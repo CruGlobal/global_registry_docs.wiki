@@ -10,7 +10,7 @@ The notification messages are very simple.  They look something like this:
 
     {
       id: 523046,
-      type_id: 1074,
+      type_id: 1074
     }
 This indicates entity 523046 (which is an instance of the entity type 1074) has been modified in some way:
 it and/or one or more of its descendant entities/fields has created, deleted, and/or updated.
