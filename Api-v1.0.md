@@ -17,7 +17,7 @@ entities | Entities roughly correspond to *rows* and *values* in a regular datab
 enum_values | Entity types that correspond to database columns have a `field_type`. If the `field_type` is `enum` then you need to specify where to find the valid values. That's what this endpoint is for.
 relationship_types | This endpoint allows you to define a type of relationship that can exist between two entities (e.g. husband/wife, mother/daughter)
 relationships | This endpoint establishes the relationship between two entities.
-subscriptions | Use this endpoint to subscribe/unsubscribe to be notified of changes to entities of a specific type.
+[subscriptions](https://github.com/CruGlobal/global_registry/wiki/Subscriptions-API) | Use this endpoint to subscribe to changes to entities of a specific type.
 systems | List of systems that are potentially pushing data into GR
 
 ## Pagination
