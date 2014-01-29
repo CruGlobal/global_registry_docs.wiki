@@ -1,6 +1,3 @@
-Entity Modification Subscriptions
----------------------------------
-
 Global Registry uses Amazon SNS to publish entity modification notifications.
 Whenever an entity is modified (created, updated, or deleted),
 a simple message is published to an Amazon SNS topic corresponding to the entity's root type.
