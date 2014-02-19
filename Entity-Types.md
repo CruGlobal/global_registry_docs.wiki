@@ -3,3 +3,4 @@ Entity Types define the types of entity (object) that can be stored in the Globa
 
 ##Example API Calls
 * [Get All Entity Types](https://github.com/CruGlobal/global_registry/wiki/Get-All-Entity-Types)
+* [Create New Entity Type](https://github.com/CruGlobal/global_registry/wiki/Create-New-Entity-Type)
