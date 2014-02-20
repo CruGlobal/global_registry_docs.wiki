@@ -2,6 +2,7 @@
 --- | ---
 **Type:** | GET
 **Request:** | `entities?entity_type=person&access_token={YOUR_API_KEY}&filters[address][country]=UK`
+(note the filters query string parameter)
 
 **Response:**
 ```javascript
