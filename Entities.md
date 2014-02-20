@@ -5,4 +5,4 @@ Entities are both objects and property values in Global Registry. For example, '
 ##Example API Calls
 * [Search Entities](https://github.com/CruGlobal/global_registry/wiki/Search-Entities)
 * [Get Entity](https://github.com/CruGlobal/global_registry/wiki/Get-Entity)
-* [Add](https://github.com/CruGlobal/global_registry/wiki/Add-Update-Entity)
+* [Add Entity](https://github.com/CruGlobal/global_registry/wiki/Add-Entity)
