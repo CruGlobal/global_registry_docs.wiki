@@ -1,7 +1,7 @@
    | &nbsp;   
 --- | ---
 **Type:** | POST
-**Request:** | `entities?entity_type=person&access_token={YOUR_API_KEY}&filters[address][country]=UK`
+**Request:** | `entities?entity_type=person&access_token={YOUR_API_KEY}`
 Note: | If you supply a client_integration_id and the entity already exist, Global Registry will do an update.
 
 
