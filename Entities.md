@@ -7,3 +7,4 @@ Entities are both objects and property values in Global Registry. For example, '
 * [Get Entity](https://github.com/CruGlobal/global_registry/wiki/Get-Entity)
 * [Add Entity](https://github.com/CruGlobal/global_registry/wiki/Add-Entity)
 * [Update Entity](https://github.com/CruGlobal/global_registry/wiki/Update-Entity)
+* [Delete Entity](https://github.com/CruGlobal/global_registry/wiki/Delete-Entity)
