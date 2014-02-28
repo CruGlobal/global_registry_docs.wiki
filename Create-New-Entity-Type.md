@@ -23,3 +23,5 @@
     }
 }
 ```
+
+When creating a root level entity, omit the parent_id field
