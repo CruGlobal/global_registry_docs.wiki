@@ -5,9 +5,10 @@ Access to the Global Registry is managed through an access token. This access to
 
 #### Authorization Header
 > Recommended
+
 The first method for supplying the access token is through an Authorization HTTP header. The format is `Authorization: Bearer xxxxxxxxx` where `xxxxxxxxx` is replaced with your actual access token.
 Example:
-```http
+```
 Authorization: Bearer abcdefghijklmnopqrstuvwxyz0123456789
 ```
 
