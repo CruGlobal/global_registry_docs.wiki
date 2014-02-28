@@ -3,7 +3,7 @@ Method | Endpoint
 ------ | --------
 POST   | /entities
 
-#### Post Data
+#### Request Body
 `Content-Type` header must be set to `application/json`.
 Post body contains the json of the Entity to be added.
 ```json
