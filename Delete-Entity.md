@@ -1,14 +1,23 @@
-   | &nbsp;   
---- | ---
-**Type:** | DELETE
-**Request:** | `entities/7176155/?entity_type=person&access_token={YOUR_API_KEY}`
+## Request
+Method | Endpoint
+------ | --------
+DELETE | /entities/:entity_id
 
-**Response:**
-```javascript
+#### Parameters
+Name | Type | Location | Description
+--- | :---: | :---: | ---
+:entitiy_id | integer<br>_required_ | uri | Entity id
+
+## Response
+```
+DELETE /entities/5806637
+```
+```json
 {
     "entity": {
-        "id": 7176155,
-        "parent_id": null
+        "person": {
+            "id": 5806637
+        }
     }
 }
 ```
