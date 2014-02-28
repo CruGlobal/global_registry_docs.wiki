@@ -15,7 +15,7 @@ Post body contains the json of the Entity to be added.
 			"gender": "male",
 			"address" {
 				"country": "UK"
-			},
+			}
 		}
     }
 }
@@ -34,7 +34,7 @@ Post body contains the json of the Entity to be added.
 			"address" {
 				"id": 7176152,
 				"country": "UK"
-			},
+			}
 		}
     }
 }
