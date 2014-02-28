@@ -1,39 +1,41 @@
-   | &nbsp;   
---- | ---
-**Type:** | POST
-**Request:** | `entities?entity_type=person&access_token={YOUR_API_KEY}`
-Note: | If you supply a client_integration_id and the entity already exist, Global Registry will do an update.
+## Request
+Method | Endpoint
+------ | --------
+POST   | /entities
 
-
-**Post Data**(application/json):
-```javascript
+#### Post Data
+`Content-Type` header must be set to `application/json`.
+Post body contains the json of the Entity to be added.
+```json
 {
     "entity": {
-        "person": {
-            "first_name": "Jon",
-            "last_name": "Vellacott",
-            "address": {
-                "country": "UK"
-            },
-            "client_integration_id": "1"
-        }
+		"person": {
+			"first_name": "John",
+			"last_name": "Doe",
+			"gender": "male",
+			"address" {
+				"country": "UK"
+			},
+		}
     }
 }
 ```
+> *Note:* If `client_integration_id` is included in the entity and already exists in the Global Registry, an update will occur instead.
 
-**Response:**
-```javascript
+## Response
+```json
 {
-    "person": {
-        "id": 7178700,
-        "parent_id": null,
-        "first_name": "Jon",
-        "last_name": "Vellacott",
-        "address": {
-            "id": 7178703,
-            "country": "UK"
-        },
-        "client_integration_id": 1
+    "entity": {
+		"person": {
+			"id": 5806637,
+			"first_name": "John",
+			"last_name": "Doe",
+			"gender": "male",
+			"address" {
+				"id": 7176152,
+				"country": "UK"
+			},
+		}
     }
 }
 ```
