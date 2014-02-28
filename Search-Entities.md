@@ -1,36 +1,46 @@
-   | &nbsp;   
---- | ---
-**Type:** | GET
-**Request:** | `entities?entity_type=person&access_token={YOUR_API_KEY}&filters[address][country]=UK`
-(note the filters query string parameter)
+## Request
+Method | Endpoint
+------ | --------
+GET    | /entities
 
-**Response:**
-```javascript
+#### Parameters
+Name | Type | Location | Description
+--- | :---: | :---: | ---
+entity_type | string<br>_required_ | query | Type of the Entity to search for.<br>_Valid types can be discovered using the [Entity Types](https://github.com/CruGlobal/global_registry/wiki/Entity-Types) endpoint._
+filters | array<br>_optional_ | query | Filters used to narrow the search results. Defined by entity types and values<br>Examples: <ul><li>`filters[first_name]=john`</li><li>`filters[address][country]=UK`</li><li>`filters[last_name]=Doe&filters[address][country]=UK`</li></ul>
+page | integer<br>_optional_ | query | Which page of results to return.<br>_Default `1`_
+
+## Response
+```json
 {
     "entities": [
         {
-            "id": 7176149,
-            "parent_id": null,
-            "first_name": "Jon",
-            "last_name": "Vellacott",
-            "address": {
-                "id": 7176152,
-                "country": "UK"
-            },
-            "client_integration_id": 1
+            "person": {
+                "id": 5806637,
+                "first_name": "John",
+                "last_name": "Doe",
+                "gender": "male",
+                "address" {
+                	"id": 7176152,
+                	"country": "UK"
+                },
+                "client_integration_id": 123
+            }
         },
         {
-            "id": 7176155,
-            "parent_id": null,
-            "first_name": "Chontelle",
-            "last_name": "Vellacott",
-            "client_integration_id": 2,
-            "middle_name": "Louise",
-            "address": {
-                "id": 7176160,
-                "country": "UK"
+            "person": {
+                "id": 2056544,
+                "first_name": "Jane",
+                "last_name": "Doe",
+                "gender": "female",
+                "address" {
+                	"id": 7176153,
+                	"country": "UK"
+                },
+                "client_integration_id": 436
             }
-        },...
+        }, ...
+    ],
     "meta": {
         "total": 62,
         "from": 1,
@@ -38,4 +48,21 @@
         "page": 1
     }
 }
+```
+
+## Examples
+
+Search for all `team` Entities
+```
+GET /entities?entity_type=team
+```
+
+Search for all `team` Entities and return the second page of results
+```
+GET /entities?entity_type=team&page=2
+```
+
+Search for all `person` Entities where `first_name` is equal to John and `country` is the UK
+```
+GET /entities?entity_type=person&filters[first_name]=john&filters[address][country]=UK
 ```
