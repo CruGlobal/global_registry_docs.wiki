@@ -26,7 +26,9 @@
 
 When creating a root level entity, omit the parent_id field.
 
-`field_type` must be one of the following:
+####`field_type` must be one of the following
+   | &nbsp;   
+--- | ---
 field_type | description
 string | Normal string type data that can be of any length. Technically you can use `string` for all your values, but doing so makes it harder to validate input
 integer | When json is output, anything with a field_type of integer will be rendered as such
