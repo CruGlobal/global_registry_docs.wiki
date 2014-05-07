@@ -9,7 +9,7 @@
     "entity_type": {
         "name": "favourite_colour",
         "field_type": "string",
-        "parent_id": "1"
+        "parent_id": "d0d86c43-311e-476f-81a5-9877aae4b4d8"
     }
 }
 ```
@@ -17,9 +17,10 @@
 ```javascript
 {
     "entity_type": {
+        "id": "62a92574-44f1-4161-a230-81f598ad660d",
         "name": "favourite_colour",
         "field_type": "string",
-        "parent_id": "1"
+        "parent_id": "d0d86c43-311e-476f-81a5-9877aae4b4d8"
     }
 }
 ```
