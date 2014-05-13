@@ -8,7 +8,7 @@ Name | Type | Description
 --- | :---: | ---
 entity_type | string<br>_required_ | Type of the Entity to search for.<br>_Valid types can be discovered using the [Entity Types](https://github.com/CruGlobal/global_registry/wiki/Entity-Types) endpoint._
 filters | array<br>_optional_ | Filters used to narrow the search results. Defined by entity types and values<br>Examples: <ul><li>`filters[first_name]=john`</li><li>`filters[address][country]=UK`</li><li>`filters[last_name]=Doe&filters[address][country]=UK`</li></ul>
-filters[owned_by] | string<br>_optional_ | Determines which system within the Global Registry to search.<br>Valid values:<ul><li>`all`_returns a detailed view with all values set by all systems_</li><li>system id</li></ul>_Defaults to Single Best Record_
+filters[owned_by] | string<br>_optional_ | Determines which system within the Global Registry to search.<br>Valid values:<ul><li>`all`_returns a detailed view with all values set by all systems_</li><li>`system_uuid`_Return data from the specified system only_</li><li>`(blank)`_Utilize Single Best Record to combine data from multiple systems_</li></ul>_Defaults to Single Best Record if omitted_
 page | integer<br>_optional_ | Which page of results to return.<br>_Default `1`_
 per_page | integer<br>_optional_ | Number of results to return in one page.<br>_Default `25`_, _Max `1000`_
 
