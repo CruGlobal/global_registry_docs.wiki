@@ -7,7 +7,7 @@ The notification messages are very simple.  They look something like this:
     {
       action: "update"
       id: "a6c9dbe0-d554-11e3-914f-12725f8f377c",
-      client_integration_id: 1074
+      client_integration_id: "1074"
     }
 This indicates entity a6c9dbe0-d554-11e3-914f-12725f8f377c has been modified in some way:
 one or more of its descendant entities/fields has been created, deleted, and/or updated.
