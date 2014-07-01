@@ -1,4 +1,4 @@
-The base url for all the API calls is [https://api.leadingwithinformation.com/](https://api.leadingwithinformation.com/). The API generally (though not perfectly) follows the REST standards for `GET`, `PUT`, `PATCH`, `POST` and `DELETE`.  Every request must include an access token. All responses are in JSON format.
+The base url for all the API calls is [https://api.leadingwithinformation.com/](https://api.global-registry.org/). The API generally (though not perfectly) follows the REST standards for `GET`, `PUT`, `PATCH`, `POST` and `DELETE`.  Every request must include an access token. All responses are in JSON format.
 
 ## Authorization
 Access to the Global Registry is managed through an access token. This access token must be supplied with every request.
