@@ -1,4 +1,4 @@
-The base url for all the API calls is [https://api.leadingwithinformation.com/](https://api.global-registry.org/). The API generally (though not perfectly) follows the REST standards for `GET`, `PUT`, `PATCH`, `POST` and `DELETE`.  Every request must include an access token. All responses are in JSON format.
+The base url for all the API calls is [https://api.global-registry.org/](https://api.global-registry.org/). The API generally (though not perfectly) follows the REST standards for `GET`, `PUT`, `PATCH`, `POST` and `DELETE`.  Every request must include an access token. All responses are in JSON format.
 
 ## Authorization
 Access to the Global Registry is managed through an access token. This access token must be supplied with every request.
@@ -16,7 +16,7 @@ Authorization: Bearer abcdefghijklmnopqrstuvwxyz0123456789
 The second method for supplying the access token is through a query parameter added to all requests. The format is `access_token=xxxxxxxxx` where `xxxxxxxxx` is replaced with your actual access token.
 Example:
 ```
-GET https://api.leadingwithinformation.com/entities/12345678?access_token=abcdefghijklmnopqrstuvwxyz0123456789
+GET https://api.global-registry.org/entities/12345678?access_token=abcdefghijklmnopqrstuvwxyz0123456789
 ```
 
 ## Example Action Call
@@ -25,7 +25,7 @@ GET https://api.leadingwithinformation.com/entities/12345678?access_token=abcdef
 
 Calls to the index action use the GET method
 ```sh
-"https://api.leadingwithinformation.com/{endpoint}?access_token={your_access_token}"
+"https://api.global-registry.org/{endpoint}?access_token={your_access_token}"
 ```
 
 ## Supported Endpoints
