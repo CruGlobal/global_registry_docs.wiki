@@ -7,7 +7,7 @@ GET    | /entities
 Name | Type | Description
 --- | :---: | ---
 entity_type | string<br>_required_ | Type of the Entity to search for.<br>_Valid types can be discovered using the [Entity Types](https://github.com/CruGlobal/global_registry/wiki/Entity-Types) endpoint._
-filters | array<br>_optional_ | Filters used to narrow the search results. Defined by entity types and values<br>Examples: <ul><li>`filters[first_name]=john`</li><li>`filters[address][country]=UK`</li><li>`filters[last_name]=Doe&filters[address][country]=UK`</li></ul>
+filters | array<br>_optional_ | Filters used to narrow the search results. Defined by entity types and values<br>Examples: <ul><li>`filters[first_name]=john`</li><li>`filters[address][country]=UK`</li><li>`filters[last_name]=Doe&filters[address][country]=UK`</li></ul> [More on filters](https://github.com/CruGlobal/global_registry/wiki/Filters)
 filters[owned_by] | string<br>_optional_ | Determines which system within the Global Registry to search.<br>Valid values:<ul><li>`all` _returns a detailed view with all values set by all systems_</li><li>`system_uuid` _Return data from the specified system only_</li><li>`(blank)` _Utilize Single Best Record to combine data from multiple systems_</li></ul>_Defaults to Single Best Record if omitted_
 page | integer<br>_optional_ | Which page of results to return.<br>_Default `1`_
 per_page | integer<br>_optional_ | Number of results to return in one page.<br>_Default `25`_, _Max `1000`_
@@ -18,25 +18,26 @@ per_page | integer<br>_optional_ | Number of results to return in one page.<br>_
     "entities": [
         {
             "person": {
-                "id": 5806637,
+                "id": "a369af52-013c-4329-928d-b53386998bdb",
                 "first_name": "John",
                 "last_name": "Doe",
                 "gender": "male",
                 "address": {
-                    "id": 7176152,
-                    "country": "UK"
+                    "id": "15ac2458-d2e8-4997-ae95-324c8890d444",
+                    "country": "UK",
+                    "client_integration_id": "456",
                 },
-                "client_integration_id": 123,
+                "client_integration_id": "123",
                 "relationship:wife": {
-                    "person": 2056544
+                    "person": "a30ee0aa-1b70-47f0-b155-3a838ef876e4"
                 },
                 "relationship:ministry": [
                     {
-                        "ministry": 1234,
+                        "ministry": "2e1f417d-bc74-491c-9c76-84670cbe40d0",
                         "role": "Team Leader"
                     },
                     {
-                        "ministry": 6786,
+                        "ministry": "883b2056-f31a-48c9-8f30-95fb7d2f56df",
                         "role": "Staff"
                     }
                 ]
@@ -44,23 +45,25 @@ per_page | integer<br>_optional_ | Number of results to return in one page.<br>_
         },
         {
             "person": {
-                "id": 2056544,
+                "id": "a30ee0aa-1b70-47f0-b155-3a838ef876e4",
                 "first_name": "Jane",
                 "last_name": "Doe",
                 "gender": "female",
                 "address": {
-                    "id": 7176153,
-                    "country": "UK"
+                    "id": "73bcf6f6-0ebb-4cb4-ba2d-952fa78c2f3a",
+                    "country": "UK",
+                    "client_integration_id": "789"
                 },
-                "client_integration_id": 436
+                "client_integration_id": "436"
             }
         }
     ],
     "meta": {
         "total": 62,
         "from": 1,
-        "to": 25,
-        "page": 1
+        "to": 2,
+        "page": 1,
+        "total_pages": 31
     }
 }
 ```
