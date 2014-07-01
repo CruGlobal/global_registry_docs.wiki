@@ -11,7 +11,7 @@ filters | array<br>_optional_ | Filters used to narrow the search results. Defin
 filters[owned_by] | string<br>_optional_ | Determines which system within the Global Registry to search.<br>Valid values:<ul><li>`all` _returns a detailed view with all values set by all systems_</li><li>`system_uuid` _Return data from the specified system only_</li><li>`(blank)` _Utilize Single Best Record to combine data from multiple systems_</li></ul>_Defaults to Single Best Record if omitted_
 page | integer<br>_optional_ | Which page of results to return.<br>_Default `1`_
 per_page | integer<br>_optional_ | Number of results to return in one page.<br>_Default `25`_, _Max `1000`_
-
+order | string<br>_optional_ | Set the sort order for the response. Multiple orders can be separated by commas.<br>Examples: <ul><li>`first_name desc`</li><li>`last_name desc, first_name`</li></ul>
 ## Response
 ```json
 {
