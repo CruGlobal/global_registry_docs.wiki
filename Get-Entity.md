@@ -10,21 +10,22 @@ Name | Type | Location | Description
 
 ## Response
 ```
-GET /entities/5806637
+GET /entities/fc30455b-a488-4aac-a791-f6692f627fbc
 ```
 ```json
 {
     "entity": {
 		"person": {
-			"id": 5806637,
+			"id": "fc30455b-a488-4aac-a791-f6692f627fbc",
 			"first_name": "John",
 			"last_name": "Doe",
-			"gender": "male",
+			"gender": "Male",
 			"address" {
-				"id": 7176152,
-				"country": "UK"
+			    "id": "6d8992e6-7908-4140-874d-02825cb3c730",
+			    "country": "UK",
+		    	    "client_integration_id": "456"
 			},
-			"client_integration_id": 123
+			"client_integration_id": "123"
 		}
     }
 }
