@@ -16,16 +16,7 @@ Authorization: Bearer abcdefghijklmnopqrstuvwxyz0123456789
 The second method for supplying the access token is through a query parameter added to all requests. The format is `access_token=xxxxxxxxx` where `xxxxxxxxx` is replaced with your actual access token.
 Example:
 ```
-GET https://api.global-registry.org/entities/12345678?access_token=abcdefghijklmnopqrstuvwxyz0123456789
-```
-
-## Example Action Call
-
-### index
-
-Calls to the index action use the GET method
-```sh
-"https://api.global-registry.org/{endpoint}?access_token={your_access_token}"
+GET /entities/12345678?access_token=abcdefghijklmnopqrstuvwxyz0123456789
 ```
 
 ## Supported Endpoints
