@@ -32,4 +32,3 @@ GET /entities/5806637
 
 #### Error Responses
 If an Entity with `entity_id ` does not exist, the API will respond with a HTTP 404 response.
-> Currently, the API responds with a HTTP 200 OK with null content if the entity_id is not found. This is a bug #11 and will be fixed.
