@@ -40,6 +40,9 @@ parameter                       | description
  `subscription[entity_type_id]` | the id of the entity type that your system would like to receive notifications of
  `subscription[endpoint]`       | An http or https url that will receive notifications.
 
+
+JSON example:
+
 ```json
 {
   "subscription": {
