@@ -13,27 +13,27 @@ Post body contains the json of the Entity to be added.
 			"first_name": "John",
 			"last_name": "Doe",
 			"gender": "male",
+                        "client_integration_id": "123",
 			"address" {
-				"country": "UK"
+				"country": "UK",
+                                "client_integration_id": "456"
 			}
 		}
     }
 }
 ```
-> *Note:* If `client_integration_id` is included in the entity and already exists in the Global Registry, an update will occur instead.
+> *Note:* If the `client_integration_id` included in the entity already exists in the Global Registry (from your system), an update will occur instead.
 
 ## Response
 ```json
 {
     "entity": {
 		"person": {
-			"id": 5806637,
-			"first_name": "John",
-			"last_name": "Doe",
-			"gender": "male",
+			"id": "d79c57ef-2ae3-4101-9301-65e397c8160e",
+                        "client_integration_id": "123",
 			"address" {
-				"id": 7176152,
-				"country": "UK"
+				"id": "1a312c8b-c3e0-4c62-b8af-37bf7c3bea41",
+                                "client_integration_id": "456",
 			}
 		}
     }
