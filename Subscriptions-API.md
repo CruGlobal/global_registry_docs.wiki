@@ -37,16 +37,16 @@ The message posted to your system will look like this:
 
 ```json
 {
-  "subscription": {
-    "subscribe_url":"https://api.global-registry.org/subscriptions/8f0894f4-a49a-4548-941b-6c31bb9822f0/confirm"
-  }
+  "action": "confirm",
+  "confirmation_url":"https://api.global-registry.org/subscriptions/8f0894f4-a49a-4548-941b-6c31bb9822f0/confirm"
 }
 ```
 **OR**
 ```xml
-<subscription>
-  <subscribe-url>https://api.global-registry.org/subscriptions/8f0894f4-a49a-4548-941b-6c31bb9822f0/confirm</subscribe-url>
-</subscription>
+<hash>
+  <action>confirm</action>
+  <confirmation-url>https://api.global-registry.org/subscriptions/8f0894f4-a49a-4548-941b-6c31bb9822f0/confirm</confirmation-url>
+</hash>
 ```
 
 ### Parameters
