@@ -10,6 +10,14 @@ The notification messages are very simple.  They look something like this:
   "client_integration_id": "1074"
 }
 ```
+**OR**
+```xml
+<hash>
+  <action>update</action>
+  <id>a6c9dbe0-d554-11e3-914f-12725f8f377c</id>
+  <client-integration-id>1074</client-integration-id>
+</hash>
+```
 This indicates entity a6c9dbe0-d554-11e3-914f-12725f8f377c has been modified in some way:
 one or more of its descendant entities/fields has been created, deleted, and/or updated.
 To learn the new state, the partner system should perform a `GET` request for that entity.
