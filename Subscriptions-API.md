@@ -10,7 +10,7 @@ The notification messages are very simple.  They look something like this:
     }
 This indicates entity a6c9dbe0-d554-11e3-914f-12725f8f377c has been modified in some way:
 one or more of its descendant entities/fields has been created, deleted, and/or updated.
-To learn the new state, the partner system should perform a GET request for that entity.
+To learn the new state, the partner system should perform a `GET` request for that entity.
 (Note: The entity is guaranteed to be a root entity.)
 
 ### Endpoints
@@ -21,7 +21,7 @@ To subscribe to modification notifications,
 send a `POST` to `/subscriptions` with the parameters described below.
 
 Global Registry will then send a 'confirmation' message to your endpoint via a `POST` request.
-You or your system must then visit the `subscribe_url` contained in that confirmation message. The message posted to your system will look like this:
+You or your system must then send a `GET` request to the `subscribe_url` contained in that confirmation message. The message posted to your system will look like this:
 
 ```json
 {
@@ -29,6 +29,12 @@ You or your system must then visit the `subscribe_url` contained in that confirm
     "subscribe_url":"https://api.global-registry.org/subscriptions/8f0894f4-a49a-4548-941b-6c31bb9822f0/confirm"
   }
 }
+```
+**OR**
+```xml
+<subscription>
+  <subscribe-url>https://api.global-registry.org/subscriptions/8f0894f4-a49a-4548-941b-6c31bb9822f0/confirm</subscribe-url>
+</subscription>
 ```
 
 ### Parameters
