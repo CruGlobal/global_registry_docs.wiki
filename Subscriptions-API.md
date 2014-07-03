@@ -22,7 +22,7 @@ Subscription
 ------------
 To subscribe to modification notifications,
 the `subscriptions` api should be called with the parameters described below.
-The API supports POST messages using either x-www-form-urlencoded or json entities.
+The API supports POST messages using json (or xml) entities.
 
 Global Registry will then send a 'confirmation' message to your endpoint.
 You or your system must then visit the `SubscribeURL` contained in that confirmation message.
@@ -46,8 +46,8 @@ JSON example:
 ```json
 {
   "subscription": {
-    "entity_type_id":"...", 
-    "endpoint":"..."
+    "entity_type_id":"8f0894f4-a49a-4548-941b-6c31bb9822f0", 
+    "endpoint":"https://example.com/updates"
   }
 }
 ```
