@@ -1,7 +1,6 @@
 Whenever an entity is modified (updated or deleted), a simple message is published to any subscribers to the corresponding entity type who also have data for that entity.
 
-Notification Messages
----------------------
+## Notification Messages
 The notification messages are very simple.  They look something like this:
 
     {
@@ -11,37 +10,36 @@ The notification messages are very simple.  They look something like this:
     }
 This indicates entity a6c9dbe0-d554-11e3-914f-12725f8f377c has been modified in some way:
 one or more of its descendant entities/fields has been created, deleted, and/or updated.
-To learn the new state, the partner system should perform an API request.
+To learn the new state, the partner system should perform a GET request for that entity.
 (Note: The entity is guaranteed to be a root entity.)
 
-Endpoints
----------
+### Endpoints
 Partner systems will need to have an http or https endpoint that can receive notification messages.
 
-Subscription
-------------
+## Subscription
 To subscribe to modification notifications,
-the `subscriptions` api should be called with the parameters described below.
-The API supports POST messages using json (or xml) entities.
+send a `POST` to `/subscriptions` with the parameters described below.
 
-Global Registry will then send a 'confirmation' message to your endpoint.
-You or your system must then visit the `SubscribeURL` contained in that confirmation message.
+Global Registry will then send a 'confirmation' message to your endpoint via a `POST` request.
+You or your system must then visit the `subscribe_url` contained in that confirmation message. The message posted to your system will look like this:
 
-Unsubscription
---------------
-...
+```json
+{
+  "subscription": {
+    "subscribe_url":"https://api.global-registry.org/subscriptions/8f0894f4-a49a-4548-941b-6c31bb9822f0/confirm"
+  }
+}
+```
 
+### Parameters
 
-Parameters
-----------
+parameter         | required? | description
+------------------|-----------|------------
+ `entity_type_id` | **yes**   | The id of the entity type that your system would like to receive notifications of.
+ `endpoint`       | **yes**   | An http or https url that will receive notifications.
+ `format`         | no        | Format that you'd like notifications in. Options are `json` or `xml`. Default is `json`
 
-parameter                       | description
---------------------------------|------------
- `subscription[entity_type_id]` | the id of the entity type that your system would like to receive notifications of
- `subscription[endpoint]`       | An http or https url that will receive notifications.
-
-
-JSON example:
+#### JSON example:
 
 ```json
 {
@@ -51,4 +49,18 @@ JSON example:
   }
 }
 ```
-Both parameters are required.
+
+#### XML example:
+
+```xml
+<subscription>
+  <entity-type-id>8f0894f4-a49a-4548-941b-6c31bb9822f0</entity-type-id>
+  <endpoint>https://example.com/updates</endpoint>
+  <format>xml</endpoint>
+</subscription>
+```
+
+## Unsubscription
+`DELETE /subscriptions/{subscription_id}`
+
+You can find out the id of a subscription by calling `GET /subscriptions`
