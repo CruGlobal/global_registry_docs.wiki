@@ -1,7 +1,7 @@
 ## Request
 Method | Endpoint
 ------ | --------
-PUT    | /entities/:entity_id
+PUT    | /entities/{entity_id}
 
 #### Parameters
 Name | Type | Location | Description
