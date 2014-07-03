@@ -4,7 +4,7 @@ Whenever an entity is modified (updated or deleted), a simple message is publish
 The notification messages are very simple.  They look something like this:
 
     {
-      action: "update"
+      action: "update",
       id: "a6c9dbe0-d554-11e3-914f-12725f8f377c",
       client_integration_id: "1074"
     }
