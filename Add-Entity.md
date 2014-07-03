@@ -3,6 +3,11 @@ Method | Endpoint
 ------ | --------
 POST   | /entities
 
+#### Parameters
+Name | Type | Location | Description
+--- | :---: | :---: | ---
+full_response | boolean<br>_optional_ | uri | You can optionally pass a url parameter of `full_response=true`. Doing so will cause the Global Registry to return the [full response](https://github.com/CruGlobal/global_registry/wiki/Get-Entity) that would come from a `GET` request for the entity you have just created. This is useful in cases where you find yourself creating or updating an entity, then immediately requesting the entity back to see what other systems have on file for it.
+
 #### Request Body - JSON
 `Content-Type` header must be set to `application/json`.
 Post body contains the json of the Entity to be added.
@@ -71,4 +76,3 @@ If an update occurred (based on client_integration_id) the response code will be
   </person>
 </entity>
 ```
-> *Note:* You can optionally pass a url parameter of `full_response=true`. Doing so will cause the Global Registry to return the [full response](https://github.com/CruGlobal/global_registry/wiki/Get-Entity) that would come from a `GET` request for the entity you have just created. This is useful in cases where you find yourself creating or updating an entity, then immediately requesting the entity back to see what other systems have on file for it.
