@@ -74,7 +74,7 @@ parameter         | required? | description
 <subscription>
   <entity-type-id>8f0894f4-a49a-4548-941b-6c31bb9822f0</entity-type-id>
   <endpoint>https://example.com/updates</endpoint>
-  <format>xml</endpoint>
+  <format>xml</format>
 </subscription>
 ```
 
