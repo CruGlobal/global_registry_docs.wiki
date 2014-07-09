@@ -5,7 +5,7 @@ The notification messages are very simple.  They look something like this:
 
 ```json
 {
-  "action": "update",
+  "action": "updated",
   "id": "a6c9dbe0-d554-11e3-914f-12725f8f377c",
   "client_integration_id": "1074"
 }
@@ -13,7 +13,7 @@ The notification messages are very simple.  They look something like this:
 **OR**
 ```xml
 <hash>
-  <action>update</action>
+  <action>updated</action>
   <id>a6c9dbe0-d554-11e3-914f-12725f8f377c</id>
   <client-integration-id>1074</client-integration-id>
 </hash>
