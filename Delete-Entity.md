@@ -10,13 +10,13 @@ Name | Type | Location | Description
 
 ## Response
 ```
-DELETE /entities/5806637
+DELETE /entities/06b1ee5a-3dcc-11e4-9a01-872af2407abc
 ```
 ```json
 {
     "entity": {
         "person": {
-            "id": 5806637
+            "id": 06b1ee5a-3dcc-11e4-9a01-872af2407abc
         }
     }
 }
