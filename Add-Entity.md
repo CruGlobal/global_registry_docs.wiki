@@ -18,7 +18,7 @@ For entities of type `person`, a `client_integration_id` is required.
         "person": {
             "first_name": "John",
             "last_name": "Doe",
-            "gender": "male",
+            "gender": "Male",
             "client_integration_id": "123",
             "address": {
                 "country": "UK",
