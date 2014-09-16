@@ -10,8 +10,8 @@ full_response | boolean<br>_optional_ | uri | You can optionally pass a url para
 
 #### Request Body - JSON
 `Content-Type` header must be set to `application/json`.
-Post body contains the json of the Entity to be added.
-A client_integration_id is required.
+Post body contains the JSON of the Entity to be added.
+For entities of type `person`, a `client_integration_id` is required.
 ```json
 {
     "entity": {
@@ -30,7 +30,7 @@ A client_integration_id is required.
 ```
 #### Request Body - XML
 `Content-Type` header must be set to `application/xml`.
-Post body contains the xml of the Entity to be added.
+Post body contains the XML of the Entity to be added.
 ```xml
 <entity>
   <person>
