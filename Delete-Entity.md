@@ -16,7 +16,7 @@ DELETE /entities/06b1ee5a-3dcc-11e4-9a01-872af2407abc
 {
     "entity": {
         "person": {
-            "id": 06b1ee5a-3dcc-11e4-9a01-872af2407abc
+            "id": "06b1ee5a-3dcc-11e4-9a01-872af2407abc"
         }
     }
 }
