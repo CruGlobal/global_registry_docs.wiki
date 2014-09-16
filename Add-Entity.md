@@ -11,6 +11,7 @@ full_response | boolean<br>_optional_ | uri | You can optionally pass a url para
 #### Request Body - JSON
 `Content-Type` header must be set to `application/json`.
 Post body contains the json of the Entity to be added.
+A client_integration_id is required.
 ```json
 {
     "entity": {
