@@ -4,10 +4,18 @@ Method | Endpoint
 ------ | --------
 GET    | /systems/:system_id
 
+#### Parameters
+
+Name | Type | Location | Description
+---- |:----:|:--------:| -----------
+:system_id | integer<br>_required_ | uri | System id
+
 ## Response
+
 ```
 GET /systems/4686168e-3f37-11e4-a741-12c37bb2d521
 ```
+
 ```json
 {
     "system": {
@@ -22,3 +30,9 @@ GET /systems/4686168e-3f37-11e4-a741-12c37bb2d521
     }
 }
 ```
+
+#### Error Responses
+
+If the :system_id is malformed, the API will return HTTP 400 (Bad Request).
+
+If a system with :system_id does not exist, the API will return results for your system (the system associated with your access_token).
