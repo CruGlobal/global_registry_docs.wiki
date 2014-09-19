@@ -31,10 +31,10 @@ GET /systems/4686168e-3f37-11e4-a741-12c37bb2d521
 }
 ```
 
-Note that if you are ("root": false) and you are not querying your own system, the API will only return the id, name, created_at, updated_at, and systems_i_trust fields.
+Note that if you are `"root": false` and you are not querying your own System, the API will only return the id, name, created_at, updated_at, and systems_i_trust fields.
 
 #### Error Responses
 
 If the :system_id is malformed, the API will return HTTP 400 (Bad Request).
 
-If a system with :system_id does not exist, the API will return results for your system (the system associated with your access_token).
+If a System with :system_id does not exist, the API will return results for your System instead (the one associated with your `access_token`).
