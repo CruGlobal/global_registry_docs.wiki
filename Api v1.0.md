@@ -27,7 +27,7 @@ Endpoint | Description
 enum_values | Entity types that correspond to database columns have a `field_type`. If the `field_type` is `enum` then you need to specify where to find the valid values. That's what this endpoint is for.
 relationship_types | This endpoint allows you to define a type of relationship that can exist between two entities (e.g. husband/wife, mother/daughter)
 [subscriptions](https://github.com/CruGlobal/global_registry/wiki/Subscriptions-API) | Use this endpoint to subscribe to changes to entities of a specific type.
-systems | List of systems that are potentially pushing data into GR
+[systems](https://github.com/CruGlobal/global_registry/wiki/Systems) | List of systems that are potentially pushing data into GR
 measurement_types | This endpoint allows you to define a type of measurement (statistic) and exposes all the functionality needed to manipulate measurement types _and_ query measurements.
 measurements | Use this endpoint to add and delete individual measurements.
 
