@@ -10,3 +10,8 @@
   * [Get All Entity Types](https://github.com/CruGlobal/global_registry/wiki/Get-All-Entity-Types)
   * [Create New Entity Type](https://github.com/CruGlobal/global_registry/wiki/Create-New-Entity-Type)
 * [Subscriptions](https://github.com/CruGlobal/global_registry/wiki/Subscriptions-API)
+* [Systems](https://github.com/CruGlobal/global_registry/wiki/Systems)
+  * [Get All Systems](https://github.com/CruGlobal/global_registry/wiki/Get-All-Systems)
+  * [Get System](https://github.com/CruGlobal/global_registry/wiki/Get-System)
+  * [Update System](https://github.com/CruGlobal/global_registry/wiki/Update-System)
+  * [Reset Access Token](https://github.com/CruGlobal/global_registry/wiki/Reset-Access-Token)
