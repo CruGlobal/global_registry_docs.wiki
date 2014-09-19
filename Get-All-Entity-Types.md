@@ -1,3 +1,5 @@
+This returns all _root_ entity types; that is, those with no parent.
+
    | &nbsp;   
 --- | ---
 **Type:** | GET
