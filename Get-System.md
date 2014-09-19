@@ -8,7 +8,7 @@ GET    | /systems/:system_id
 
 Name | Type | Location | Description
 ---- |:----:|:--------:| -----------
-:system_id | integer<br>_required_ | uri | System id
+:system_id | UUID<br>_required_ | uri | System id
 
 ## Response
 
