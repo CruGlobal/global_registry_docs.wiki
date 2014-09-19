@@ -6,6 +6,10 @@ GET    | /systems
 
 ## Response
 
+```
+GET /systems
+```
+
 ```json
 {
     "systems": [
