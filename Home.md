@@ -1,4 +1,4 @@
-[Api v1.0](https://github.com/CruGlobal/global_registry/wiki/Api-v1.0)
+[Api v1.0](Api-v1.0)
 * [Entities](https://github.com/CruGlobal/global_registry/wiki/Entities)
   * [Search Entities](https://github.com/CruGlobal/global_registry/wiki/Search-Entities)
   * [Entity Filters](https://github.com/CruGlobal/global_registry/wiki/Entity-Filters)
