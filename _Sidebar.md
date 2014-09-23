@@ -1,17 +1,17 @@
-[Api v1.0](https://github.com/CruGlobal/global_registry/wiki/Api-v1.0)
-* [Entities](https://github.com/CruGlobal/global_registry/wiki/Entities)
-  * [Search Entities](https://github.com/CruGlobal/global_registry/wiki/Search-Entities)
-  * [Entity Filters](https://github.com/CruGlobal/global_registry/wiki/Entity-Filters)
-  * [Get Entity](https://github.com/CruGlobal/global_registry/wiki/Get-Entity)
-  * [Add Entity](https://github.com/CruGlobal/global_registry/wiki/Add-Entity)
-  * [Update Entity](https://github.com/CruGlobal/global_registry/wiki/Update-Entity)
-  * [Delete Entity](https://github.com/CruGlobal/global_registry/wiki/Delete-Entity)
-* [Entity Types](https://github.com/CruGlobal/global_registry/wiki/Entity-Types)
-  * [Get All Entity Types](https://github.com/CruGlobal/global_registry/wiki/Get-All-Entity-Types)
-  * [Create New Entity Type](https://github.com/CruGlobal/global_registry/wiki/Create-New-Entity-Type)
-* [Subscriptions](https://github.com/CruGlobal/global_registry/wiki/Subscriptions-API)
-* [Systems](https://github.com/CruGlobal/global_registry/wiki/Systems)
-  * [Get All Systems](https://github.com/CruGlobal/global_registry/wiki/Get-All-Systems)
-  * [Get System](https://github.com/CruGlobal/global_registry/wiki/Get-System)
-  * [Update System](https://github.com/CruGlobal/global_registry/wiki/Update-System)
-  * [Reset Access Token](https://github.com/CruGlobal/global_registry/wiki/Reset-Access-Token)
+[[Api v1.0]]
+* [[Entities]]
+  * [[Search Entities]]
+  * [[Entity Filters]]
+  * [[Get Entity]]
+  * [[Add Entity]]
+  * [[Update Entity]]
+  * [[Delete Entity]]
+* [[Entity Types]]
+  * [[Get All Entity Types]]
+  * [[Create New Entity Type]]
+* [[Subscriptions|Subscriptions-API]]
+* [[Systems]]
+  * [[Get All Systems]]
+  * [[Get System]]
+  * [[Update System]]
+  * [[Reset Access Token]]
