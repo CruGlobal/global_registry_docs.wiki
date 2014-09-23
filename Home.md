@@ -1,17 +1,17 @@
-[Api v1.0](Api-v1.0)
-* [Entities](Entities)
-  * [Search Entities](Search-Entities)
-  * [Entity Filters](Entity-Filters)
-  * [Get Entity](Get-Entity)
-  * [Add Entity](Add-Entity)
-  * [Update Entity](Update-Entity)
-  * [Delete Entity](Delete-Entity)
-* [Entity Types](Entity-Types)
-  * [Get All Entity Types](Get-All-Entity-Types)
-  * [Create New Entity Type](Create-New-Entity-Type)
-* [Subscriptions](Subscriptions-API)
-* [Systems](Systems)
-  * [Get All Systems](Get-All-Systems)
-  * [Get System](Get-System)
-  * [Update System](Update-System)
-  * [Reset Access Token](Reset-Access-Token)
+[[Api v1.0]]
+* [[Entities]]
+  * [[Search Entities]]
+  * [[Entity Filters]]
+  * [[Get Entity]]
+  * [[Add Entity]]
+  * [[Update Entity]]
+  * [[Delete Entity]]
+* [[Entity Types]]
+  * [[Get All Entity Types]]
+  * [[Create New Entity Type]]
+* [[Subscriptions|Subscriptions-API]]
+* [[Systems]]
+  * [[Get All Systems]]
+  * [[Get System]]
+  * [[Update System]]
+  * [[Reset Access Token]]
