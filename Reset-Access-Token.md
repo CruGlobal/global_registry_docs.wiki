@@ -8,7 +8,7 @@ POST   | /systems/reset_access_token?id=:system_id
 
 Name | Type | Location | Description
 ---- |:----:|:--------:| -----------
-id | UUID<br>_required_ | uri | System id
+id | UUID<br>_optional_ | uri | System id
 
 ## Response
 
@@ -33,4 +33,4 @@ If the :system_id is malformed, the API will return HTTP 400 (Bad Request).
 
 If you are `"root": false` and you present a valid :system_id other than your own, the API will return HTTP 400 (Bad Request).
 
-If a System with :system_id does not exist, the API will reset your System's `access_token` instead.
+If a System with :system_id does not exist, or if the id parameter is not provided, the API will reset your System's `access_token` instead.
