@@ -10,6 +10,7 @@
   * [[Get All Entity Types]]
   * [[Create New Entity Type]]
 * [[Enum Values]]
+  * [[Get Enum Values]]
 * [[Relationship Types]]
 * [[Subscriptions|Subscriptions-API]]
 * [[Systems]]
