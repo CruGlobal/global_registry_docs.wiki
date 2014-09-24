@@ -45,6 +45,12 @@ In this example, the id of the enum named 'gender' is provided. The API returns 
 }
 ```
 
+Note, however, that querying the [[Entities]] endpoint can be simpler:
+
+```
+GET /entities?entity_type=gender
+```
+
 #### Error Responses
 
 If the enum_field_type_id is malformed or is not provided, the API will return HTTP 400 (Bad Request).
