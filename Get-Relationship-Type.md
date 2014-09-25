@@ -31,22 +31,7 @@ GET /relationship_types/d89e0eea-dc46-11e3-8a30-12768b82bfd5
                 "id": "7887b138-0837-11e4-83ce-12543788cf06",
                 "name": "staff_account"
             },
-            {
-                "field_type": "datetime",
-                "id": "9d098c5c-0837-11e4-b0f2-12543788cf06",
-                "name": "date_joined_staff"
-            },
-            {
-                "field_type": "datetime",
-                "id": "a9e33f40-0837-11e4-80cd-12543788cf06",
-                "name": "date_left_staff"
-            },
-            {
-                "description": "The staff members account in this ministries donation system",
-                "field_type": "string",
-                "id": "c8bde348-0837-11e4-8183-12543788cf06",
-                "name": "designation"
-            }
+            ...
         ],
         "id": "d89e0eea-dc46-11e3-8a30-12768b82bfd5",
         "relationship1": {
