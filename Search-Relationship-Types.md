@@ -10,11 +10,9 @@ Any individual filter parameter is optional, but at least one is required to nar
 
 Name | Type | Description
 ---- |:----:| -----------
-filters[created_at] | something | something...
-filters[updated_at] | something | something...
-filters[between] | something | something...
+filters[between] | UUID,UUID | The two [[Entity Types]] (comma separated) that must appear in the relationship, in either order
 filters[involving] | UUID | The [[Entity Type|Entity-Types]] that must appear on at least one side of a relationship
-filters[:relationship_type_field] | array | Any field of a Relationship Type can be the subject of a filter. For example, `filters[relationship2][entity_type]=person`
+filters[:relationship_type_field] | array | Any top-level field of a Relationship Type can be the subject of a filter. For example, `filters[relationship1]=husband`
 
 ## Response
 
