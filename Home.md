@@ -23,3 +23,5 @@
   * [[Reset Access Token]]
 * [[Measurement Types]]
 * [[Measurements]]
+  * [[Add Measurement]]
+  * [[Delete Measurement]]
