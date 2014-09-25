@@ -13,14 +13,42 @@ Name | Type | Location | Description
 ## Response
 
 ```
-GET /relationship_types/2c7fac5a-346a-11e4-a7bf-6ffe51d55f13
+GET /relationship_types/d89e0eea-dc46-11e3-8a30-12768b82bfd5
 ```
 
 ```json
 {
     "relationship_type": {
-        "fields": [],
-        "id": "2c7fac5a-346a-11e4-a7bf-6ffe51d55f13",
+        "fields": [
+            {
+                "field_type": "string",
+                "id": "00c15746-ecce-11e3-b0bc-12768b82bfd5",
+                "name": "role"
+            },
+            {
+                "description": "the personal responsibility center for this staff member (in this ministry). ",
+                "field_type": "string",
+                "id": "7887b138-0837-11e4-83ce-12543788cf06",
+                "name": "staff_account"
+            },
+            {
+                "field_type": "datetime",
+                "id": "9d098c5c-0837-11e4-b0f2-12543788cf06",
+                "name": "date_joined_staff"
+            },
+            {
+                "field_type": "datetime",
+                "id": "a9e33f40-0837-11e4-80cd-12543788cf06",
+                "name": "date_left_staff"
+            },
+            {
+                "description": "The staff members account in this ministries donation system",
+                "field_type": "string",
+                "id": "c8bde348-0837-11e4-8183-12543788cf06",
+                "name": "designation"
+            }
+        ],
+        "id": "d89e0eea-dc46-11e3-8a30-12768b82bfd5",
         "relationship1": {
             "entity_type": "person",
             "relationship_name": "person"
@@ -29,7 +57,7 @@ GET /relationship_types/2c7fac5a-346a-11e4-a7bf-6ffe51d55f13
             "entity_type": "ministry",
             "relationship_name": "ministry"
         },
-        "relationship_entity_type_id": "2c7f1010-346a-11e4-a7be-3b1fd9c1ee85"
+        "relationship_entity_type_id": "d89d7714-dc46-11e3-905f-12768b82bfd5"
     }
 }
 ```
