@@ -18,13 +18,59 @@ filters[perm_link] | string | Only return Measurement Types that match this stri
 ## Response
 
 ```
-GET /measurement_types?filters[at_date]=2014-09-25
+GET /measurement_types?filters[at_date]=2014-07-04&filters[perm_link]=LMI&filters[related_entity_id]=332a1aec-f1fb-11e3-bcb3-12725f8f377c
 ```
 
-In this example, results are filtered to show only measurements for 2014/9/25. This includes any _monthly_ measurements for 2014/9, and any _yearly_ measurements for 2014.
+In this example, results are filtered to show only measurements for 2014/7/4. This includes any _monthly_ measurements for 2014/7, and any _yearly_ measurements for 2014. The results are further filtered to show Measurement Types with a perm_link of "LMI", and measurements for a specific entity.
 
-Note that all Measurement Types are still returned, even those with no measurements. To shorten this list, use a perm_link filter.
+Note that all matching Measurement Types are still returned, even those with no measurements.
 
 ```json
-...
+{
+  "measurement_types": [
+    {
+      "id": "672fbfc0-e0e6-11e3-8f08-12725f8f377c",
+      "name": "ActualReportingNodes",
+      "description": null,
+      "perm_link": "LMI",
+      "frequency": "monthly",
+      "unit": "people",
+      "related_entity_type_id": "896e2bae-e0d6-11e3-920e-12725f8f377c",
+      "measurements": [
+        {
+          "id": "00d914dc-3fdd-11e4-ad72-12c37bb2d521",
+          "period": "2014-07",
+          "value": "3.0",
+          "related_entity_id": "332a1aec-f1fb-11e3-bcb3-12725f8f377c"
+        }
+      ]
+    },
+    {
+      "id": "678f31bc-e0e6-11e3-9c76-12725f8f377c",
+      "name": "PossibleReportingNodes",
+      "description": null,
+      "perm_link": "LMI",
+      "frequency": "monthly",
+      "unit": "people",
+      "related_entity_type_id": "896e2bae-e0d6-11e3-920e-12725f8f377c",
+      "measurements": [
+        {
+          "id": "0a9e188c-3fdd-11e4-b129-12c37bb2d521",
+          "period": "2014-07",
+          "value": "3.0",
+          "related_entity_id": "332a1aec-f1fb-11e3-bcb3-12725f8f377c"
+        }
+      ]
+    },
+    {
+      "id": "67edd2a8-e0e6-11e3-a921-12725f8f377c",
+      "name": "SL_NewStint",
+      "description": null,
+      "perm_link": "LMI",
+      "frequency": "monthly",
+      "unit": "people",
+      "related_entity_type_id": "896e2bae-e0d6-11e3-920e-12725f8f377c",
+      "measurements": [ ]
+    },
+    ...
 ```
