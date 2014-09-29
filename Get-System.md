@@ -6,9 +6,9 @@ GET    | /systems/{system_id}
 
 #### Parameters
 
-Name | Type | Location | Description
----- |:----:|:--------:| -----------
-{system_id} | UUID<br>_required_ | uri | System id
+Name | Type | Description
+---- |:----:| -----------
+{system_id} | UUID<br>_required_ | System id
 
 ## Response
 

@@ -4,9 +4,9 @@ Method | Endpoint
 DELETE | /entities/{entity_id}
 
 #### Parameters
-Name | Type | Location | Description
---- | :---: | :---: | ---
-{entity_id} | integer<br>_required_ | uri | Entity id
+Name | Type | Description
+---- |:----:| -----------
+{entity_id} | integer<br>_required_ | Entity id
 
 ## Response
 ```

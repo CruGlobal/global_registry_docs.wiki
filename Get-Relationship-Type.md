@@ -6,9 +6,9 @@ GET    | /relationship_types/{relationship_type_id}
 
 #### Parameters
 
-Name | Type | Location | Description
----- |:----:|:--------:| -----------
-{relationship_type_id} | UUID<br>_required_ | uri | UUID of an existing Relationship Type
+Name | Type | Description
+---- |:----:| -----------
+{relationship_type_id} | UUID<br>_required_ | UUID of an existing Relationship Type
 
 ## Response
 

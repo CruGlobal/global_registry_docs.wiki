@@ -6,9 +6,9 @@ POST   | /systems/reset_access_token?id={system_id}
 
 #### Parameters
 
-Name | Type | Location | Description
----- |:----:|:--------:| -----------
-id | UUID<br>_optional_ | uri | System id
+Name | Type | Description
+---- |:----:| -----------
+id | UUID<br>_optional_ | System id
 
 ## Response
 
