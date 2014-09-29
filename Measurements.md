@@ -4,5 +4,5 @@ Measurements are regular metrics/measurements about an entity. They are usually 
 
 ## Example API Calls
 
-* [[Add Measurement]]
+* [[Create Measurement]]
 * [[Delete Measurement]]

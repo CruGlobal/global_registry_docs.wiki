@@ -6,7 +6,7 @@ Entities are both objects and property values in Global Registry. For example, '
 
 * [[Search Entities]]
 * [[Get Entity]]
-* [[Add Entity]]
+* [[Create Entity]]
 * [[Update Entity]]
 * [[Delete Entity]]
 
