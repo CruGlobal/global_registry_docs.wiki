@@ -9,7 +9,7 @@ PUT    | /systems/{system_id}
 Name | Type | Description
 ---- |:----:| -----------
 {system_id} | UUID<br>_required_ | System id
-full_response | boolean<br>_optional_ | similar behavior to [Update Entity](https://github.com/CruGlobal/global_registry/wiki/Update-Entity)
+full_response | boolean<br>_optional_ | similar behavior to [[Update Entity]]
 
 #### Request Body
 
