@@ -2,11 +2,11 @@
 
 Creating a new template for enumerations (that is, a fixed list of possible values) is a three-step process:
 
-  1. Create the enum_values entity_type
-  2. Create the enum entity_type
-  3. Create the list of possible values (entities)
+  1. Create the enum_values Entity Type
+  2. Create the enum Entity Type
+  3. Create the list of possible values (Entities)
 
-#### Create the enum_values entity_type
+#### Create the enum_values Entity Type
 
 ```
 POST /entity_types
@@ -25,7 +25,9 @@ Note that the UUID of the [[Entity Type|Entity-Types]] named `_enum_values` must
 }
 ```
 
-#### Create the enum entity_type
+The response will contain an id (in UUID form) for the newly created Entity Type. This UUID will be needed in the next step below.
+
+#### Create the enum Entity Type
 
 ```
 POST /entity_types
@@ -35,7 +37,7 @@ Note that the UUID of a root Entity Type like `person` or `ministry` must be pro
 
 Also, the best practice is to give this enum the same name as the corresponding enum_values above.
 
-Finally, the UUID of the corresponding enum_values above must be provided as the enum_values_type_id here.
+Finally, the UUID of the corresponding enum_values above must be provided as the enum_values_type_id here:
 
 ```json
 {
@@ -49,7 +51,7 @@ Finally, the UUID of the corresponding enum_values above must be provided as the
 }
 ```
 
-#### Create the list of possible values (entities)
+#### Create the list of possible values (Entities)
 
 ```
 POST /entities
@@ -64,3 +66,5 @@ POST /entities
     }
 }
 ```
+
+Note that this same transaction may be used to add to an existing list.
