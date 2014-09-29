@@ -2,13 +2,13 @@
 
 Method | Endpoint
 ------ | --------
-PUT    | /systems/:system_id
+PUT    | /systems/{system_id}
 
 #### Parameters
 
 Name | Type | Location | Description
 ---- |:----:|:--------:| -----------
-:system_id | UUID<br>_required_ | uri | System id
+{system_id} | UUID<br>_required_ | uri | System id
 full_response | boolean<br>_optional_ | uri | similar behavior to [Update Entity](https://github.com/CruGlobal/global_registry/wiki/Update-Entity)
 
 #### Request Body
@@ -45,8 +45,8 @@ If an update occurred, the API will return HTTP 200 (OK).
 
 #### Error Responses
 
-If the :system_id is malformed, the API will return HTTP 400 (Bad Request).
+If the {system_id} is malformed, the API will return HTTP 400 (Bad Request).
 
 If the `name` is already taken by some other System, the API will return HTTP 400 (Bad Request).
 
-If a System with :system_id does not exist, the API will update your System instead (the one associated with your `access_token`).
+If a System with {system_id} does not exist, the API will update your System instead (the one associated with your `access_token`).

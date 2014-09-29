@@ -16,15 +16,14 @@ Note: Searches will always be performed in a case insensitive manner.
 | Filter | Explanation |
 | ------ | ----------- |
 | filters[owned_by]=all | Returns field values from all systems |
-| filters[owned_by]=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx | Returns field values from a specific system |
-| filters[owned_by][]=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx&filters[owned_by][]=yyyyyyyy-yyyy-yyyy-yyyy-yyyyyyyy | Returns field values from multiple systems |
+| filters[owned_by]={UUID} | Returns field values from a specific system identified by {UUID} in the form xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx |
+| filters[owned_by][]={UUID1}&filters[owned_by][]={UUID2} | Returns field values from multiple systems |
 
 ### Relationship Filters
 | Filter | Explanation |
 | ------ | ----------- |
 | filters[wife:relationship][first_name]=wilma | return people with a wife relationship, where the related entity has a first name "wilma". |
-| filters[ministry:relationship:role]=Director | return anyone who is a director (of any ministry. “role” is a property that sits on the _relationship entity for ministry_person. |
-| *filters[ministry:relationship:role][xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx]=Director | *return directors of a specific ministry (using the uuid of the related ministry) |
+| filters[ministry:relationship:role]=Director | return anyone who is a director (of any ministry. "role" is a property that sits on the _relationship entity for ministry_person. |
+| *filters[ministry:relationship:role][{UUID}]=Director | *return directors of a specific ministry (using the {UUID} of the related ministry) |
 
 *Not yet implemented
-

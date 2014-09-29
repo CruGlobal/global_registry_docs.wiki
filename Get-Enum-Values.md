@@ -2,7 +2,7 @@
 
 Method | Endpoint
 ------ | --------
-GET    | /enum_values?enum_field_type_id=:entity_type_id
+GET    | /enum_values?enum_field_type_id={entity_type_id}
 
 #### Parameters
 

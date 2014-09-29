@@ -2,13 +2,13 @@
 
 Method | Endpoint
 ------ | --------
-GET    | /systems/:system_id
+GET    | /systems/{system_id}
 
 #### Parameters
 
 Name | Type | Location | Description
 ---- |:----:|:--------:| -----------
-:system_id | UUID<br>_required_ | uri | System id
+{system_id} | UUID<br>_required_ | uri | System id
 
 ## Response
 
@@ -35,6 +35,6 @@ Note that if you are `"root": false` and you are not querying your own System, t
 
 #### Error Responses
 
-If the :system_id is malformed, the API will return HTTP 400 (Bad Request).
+If the {system_id} is malformed, the API will return HTTP 400 (Bad Request).
 
-If a System with :system_id does not exist, the API will return results for your System instead (the one associated with your `access_token`).
+If a System with {system_id} does not exist, the API will return results for your System instead (the one associated with your `access_token`).

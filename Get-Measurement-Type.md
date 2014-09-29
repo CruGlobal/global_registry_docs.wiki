@@ -2,13 +2,13 @@
 
 Method | Endpoint
 ------ | --------
-GET    | /measurement_types/:measurement_type_id
+GET    | /measurement_types/{measurement_type_id}
 
 #### Parameters
 
 Name | Type | Description
 ---- |:----:| -----------
-:measurement_type_id | UUID<br>_required_ | UUID of an existing Measurement Type
+{measurement_type_id} | UUID<br>_required_ | UUID of an existing Measurement Type
 
 ## Response
 
@@ -48,6 +48,6 @@ GET /measurement_types/65ab2428-e0e6-11e3-bcd2-12725f8f377c
 
 #### Error Responses
 
-If the :measurement_type_id is malformed, the API will return HTTP 400 (Bad Request).
+If the {measurement_type_id} is malformed, the API will return HTTP 400 (Bad Request).
 
-If a Measurement Type with :measurement_type_id does not exist, the API will return HTTP 404 (Not Found).
+If a Measurement Type with {measurement_type_id} does not exist, the API will return HTTP 404 (Not Found).

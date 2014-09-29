@@ -2,7 +2,7 @@
 
 Method | Endpoint
 ------ | --------
-POST   | /systems/reset_access_token?id=:system_id
+POST   | /systems/reset_access_token?id={system_id}
 
 #### Parameters
 
@@ -29,8 +29,8 @@ POST /systems/reset_access_token?id=cd200e6a-3eb6-11e4-ad02-e77b65b8fe30
 
 #### Error Responses
 
-If the :system_id is malformed, the API will return HTTP 400 (Bad Request).
+If the {system_id} is malformed, the API will return HTTP 400 (Bad Request).
 
-If you are `"root": false` and you present a valid :system_id other than your own, the API will return HTTP 400 (Bad Request).
+If you are `"root": false` and you present a valid {system_id} other than your own, the API will return HTTP 400 (Bad Request).
 
-If a System with :system_id does not exist, or if the id parameter is not provided, the API will reset your System's `access_token` instead.
+If a System with {system_id} does not exist, or if the id parameter is not provided, the API will reset your System's `access_token` instead.

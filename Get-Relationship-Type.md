@@ -2,13 +2,13 @@
 
 Method | Endpoint
 ------ | --------
-GET    | /relationship_types/:relationship_type_id
+GET    | /relationship_types/{relationship_type_id}
 
 #### Parameters
 
 Name | Type | Location | Description
 ---- |:----:|:--------:| -----------
-:relationship_type_id | UUID<br>_required_ | uri | UUID of an existing Relationship Type
+{relationship_type_id} | UUID<br>_required_ | uri | UUID of an existing Relationship Type
 
 ## Response
 
@@ -49,6 +49,6 @@ GET /relationship_types/d89e0eea-dc46-11e3-8a30-12768b82bfd5
 
 #### Error Responses
 
-If the :relationship_type_id is malformed, the API will return HTTP 400 (Bad Request).
+If the {relationship_type_id} is malformed, the API will return HTTP 400 (Bad Request).
 
-If a Relationship Type with :relationship_type_id does not exist, the API will return HTTP 404 (Not Found).
+If a Relationship Type with {relationship_type_id} does not exist, the API will return HTTP 404 (Not Found).
