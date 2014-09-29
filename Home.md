@@ -9,6 +9,7 @@
 * [[Entity Types]]
   * [[Get All Entity Types]]
   * [[Create New Entity Type]]
+  * [[Create New Enum]]
 * [[Enum Values]]
   * [[Get Enum Values]]
 * [[Relationship Types]]

@@ -17,10 +17,10 @@ Note that the UUID of the [[Entity Type|Entity-Types]] named `_enum_values` must
 ```json
 {
     "entity_type": {
-        "name": "home_page",
+        "name": "search_engine",
         "field_type": "enum_values",
         "parent_id": "{UUID of _enum_values Entity Type}",
-        "description": "Root level home page entity type to store enum values"
+        "description": "Root level search engine entity type to store enum values"
     }
 }
 ```
@@ -42,10 +42,10 @@ Finally, the UUID of the corresponding enum_values above must be provided as the
 ```json
 {
     "entity_type": {
-        "name": "home_page",
+        "name": "search_engine",
         "field_type": "enum",
         "parent_id": "{UUID of person Entity Type}",
-        "description": "URL of your home page",
+        "description": "Name of your favorite Web search engine",
         "enum_values_type_id": "{UUID of corresponding enum_values Entity Type}"
     }
 }
@@ -61,10 +61,20 @@ POST /entities
 {
     "entity": {
         "_enum_values": {
-            "home_page": [ "Yahoo!", "Google" ]
+            "search_engine": [ "Google", "Baidu", "Yahoo!", "Bing" ]
         }
     }
 }
 ```
 
-Note that this same transaction may be used to add to an existing list.
+Note that this same transaction may be used to add to an existing list:
+
+```json
+{
+    "entity": {
+        "_enum_values": {
+            "search_engine": "DuckDuckGo"
+        }
+    }
+}
+```

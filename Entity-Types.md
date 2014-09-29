@@ -6,3 +6,7 @@ Entity Types define the types of entity (object) that can be stored in the Globa
 
 * [[Get All Entity Types]]
 * [[Create New Entity Type]]
+
+## Additional Examples
+
+* [[Create New Enum]]
