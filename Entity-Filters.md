@@ -5,6 +5,7 @@ The `GET /entities` endpoint supports the ability to filter on any value at any 
 Note: Searches will always be performed in a case insensitive manner.
 
 ### String filters
+
 | Filter | Explanation |
 | ------ | ----------- |
 | filters[name]=Freddie | Simple filter (case insensitive) |
@@ -13,6 +14,7 @@ Note: Searches will always be performed in a case insensitive manner.
 | filters[name:ends]=fred | Name ends with “fred” |
 
 ### System Filters
+
 | Filter | Explanation |
 | ------ | ----------- |
 | filters[owned_by]=all | Returns field values from all systems |
@@ -20,6 +22,7 @@ Note: Searches will always be performed in a case insensitive manner.
 | filters[owned_by][]={UUID1}&filters[owned_by][]={UUID2} | Returns field values from multiple systems |
 
 ### Relationship Filters
+
 | Filter | Explanation |
 | ------ | ----------- |
 | filters[wife:relationship][first_name]=wilma | return people with a wife relationship, where the related entity has a first name "wilma". |

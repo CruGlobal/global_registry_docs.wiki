@@ -1,14 +1,17 @@
 ## Request
+
 Method | Endpoint
 ------ | --------
 DELETE | /entities/{entity_id}
 
 #### Parameters
+
 Name | Type | Description
 ---- |:----:| -----------
 {entity_id} | integer<br>_required_ | Entity id
 
 ## Response
+
 ```
 DELETE /entities/06b1ee5a-3dcc-11e4-9a01-872af2407abc
 ```

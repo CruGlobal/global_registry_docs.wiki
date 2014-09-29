@@ -1,14 +1,17 @@
 ## Request
+
 Method | Endpoint
 ------ | --------
 GET    | /entities/{entity_id}
 
 #### Parameters
+
 Name | Type | Description
 ---- |:----:| -----------
 {entitiy_id} | integer<br>_required_ | Entity id
 
 ## Response
+
 ```
 GET /entities/fc30455b-a488-4aac-a791-f6692f627fbc
 ```
@@ -32,4 +35,5 @@ GET /entities/fc30455b-a488-4aac-a791-f6692f627fbc
 ```
 
 #### Error Responses
+
 If an Entity with {entity_id} does not exist, the API will return HTTP 404 (Not Found).

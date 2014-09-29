@@ -1,9 +1,11 @@
 The base url for all the API calls is https://api.global-registry.org/. The API generally (though not perfectly) follows the REST standards for `GET`, `PUT`, `PATCH`, `POST` and `DELETE`.  Every request must include an access token. All responses are in JSON format.
 
 ## Authorization
+
 Access to the Global Registry is managed through an access token. This access token must be supplied with every request.
 
 #### Authorization Header
+
 > Recommended
 
 The first method for supplying the access token is through an Authorization HTTP header. The format is `Authorization: Bearer xxxxxxxxx` where `xxxxxxxxx` is replaced with your actual access token.
@@ -13,6 +15,7 @@ Authorization: Bearer abcdefghijklmnopqrstuvwxyz0123456789
 ```
 
 #### Query string parameter
+
 The second method for supplying the access token is through a query parameter added to all requests. The format is `access_token=xxxxxxxxx` where `xxxxxxxxx` is replaced with your actual access token.
 Example:
 ```
@@ -20,6 +23,7 @@ GET /entities/12345678?access_token=abcdefghijklmnopqrstuvwxyz0123456789
 ```
 
 ## Supported Endpoints
+
 Endpoint | Description
 --- | --- 
 [[entity_types|Entity-Types]] | Entity types roughly correspond to *tables* in a regular database schema, and also *columns* in those tables. Examples of entity types include 'person', 'team', etc. This endpoint exposes all the functionality needed to manipulate entity types.
@@ -32,4 +36,5 @@ Endpoint | Description
 [[measurements]] | Use this endpoint to add and delete individual measurements.
 
 ## Pagination
+
 By default results are paginated and show the first 25 entries. 
