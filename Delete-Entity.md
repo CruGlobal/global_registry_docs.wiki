@@ -8,7 +8,7 @@ DELETE | /entities/{entity_id}
 
 Name | Type | Description
 ---- |:----:| -----------
-{entity_id} | integer<br>_required_ | Entity id
+{entity_id} | UUID<br>_required_ | UUID of an existing Entity
 
 ## Response
 
