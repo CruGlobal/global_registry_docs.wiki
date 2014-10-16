@@ -8,7 +8,7 @@ GET    | /enum_values?enum_field_type_id={entity_type_id}
 
 Name | Type | Description
 ---- |:----:| -----------
-enum_field_type_id | UUID<br>_required_ | The id of an entity_type whose field_type is 'enum'
+enum_field_type_id={entity_type_id} | UUID<br>_required_ | The UUID of an Entity Type whose field_type is 'enum'
 
 ## Response
 
