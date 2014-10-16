@@ -8,7 +8,7 @@ GET    | /entities/{entity_id}
 
 Name | Type | Description
 ---- |:----:| -----------
-{entitiy_id} | integer<br>_required_ | Entity id
+{entitiy_id} | UUID<br>_required_ | UUID of an existing Entity
 
 ## Response
 
