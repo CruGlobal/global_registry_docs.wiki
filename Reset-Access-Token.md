@@ -8,7 +8,7 @@ POST   | /systems/reset_access_token?id={system_id}
 
 Name | Type | Description
 ---- |:----:| -----------
-id | UUID<br>_optional_ | System id
+id | UUID<br>_optional_ | UUID of an existing System
 
 ## Response
 
