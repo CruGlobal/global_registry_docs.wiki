@@ -8,7 +8,7 @@ GET    | /systems/{system_id}
 
 Name | Type | Description
 ---- |:----:| -----------
-{system_id} | UUID<br>_required_ | System id
+{system_id} | UUID<br>_required_ | UUID of an existing System
 
 ## Response
 
