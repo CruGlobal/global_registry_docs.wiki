@@ -30,7 +30,7 @@ Endpoint | Description
 [[entities]] | Entities roughly correspond to *rows* and *values* in a regular database table. This endpoint exposes all the functionality needed to manipulate entities.
 [[enum_values|Enum-Values]] | Entity types that correspond to database columns have a `field_type`. If the `field_type` is `enum` then you need to specify where to find the valid values. That's what this endpoint is for.
 [[relationship_types|Relationship-Types]] | This endpoint allows you to define a type of relationship that can exist between two entities (e.g. husband/wife, mother/daughter)
-relationships | There is no endpoint for [[relationships]]. Rather, relationships are expressed as attributes of [[Entities]] and are manipulated with that endpoint.
+relationships | There is no endpoint for [[Relationships]]. Rather, [[Relationships]] are expressed as attributes of [[Entities]] and are manipulated with that endpoint.
 [[subscriptions|Subscriptions-API]] | Use this endpoint to subscribe to changes to entities of a specific type.
 [[systems]] | List of systems that are potentially pushing data into GR
 [[measurement_types|Measurement-Types]] | This endpoint allows you to define a type of measurement (statistic) and exposes all the functionality needed to manipulate measurement types _and_ query measurements.
