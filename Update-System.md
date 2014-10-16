@@ -8,7 +8,7 @@ PUT    | /systems/{system_id}
 
 Name | Type | Description
 ---- |:----:| -----------
-{system_id} | UUID<br>_required_ | System id
+{system_id} | UUID<br>_required_ | UUID of an existing System
 full_response | boolean<br>_optional_ | similar behavior to [[Update Entity]]
 
 #### Request Body
