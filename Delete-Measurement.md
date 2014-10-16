@@ -8,7 +8,7 @@ DELETE | /measurements/{measurement_id}
 
 Name | Type | Description
 ---- |:----:| -----------
-{measurement_id} | UUID<br>_required_ | Measurement id
+{measurement_id} | UUID<br>_required_ | UUID of an existing Measurement
 
 ## Response
 
