@@ -4,6 +4,6 @@ Entities can be related to other entities using relationships. Simple parent-chi
 
 ## Example API Calls
 
-There is no endpoint for Relationships. Rather, Relationships are expressed as attributes of Entities and are manipulated with that endpoint.
+There is no endpoint for Relationships. Rather, Relationships are expressed as attributes of [[Entities]] and are manipulated with that endpoint.
 
 * [[Create New Relationship]]
