@@ -7,7 +7,8 @@ The notification messages are very simple.  They look something like this:
 {
   "action": "updated",
   "id": "a6c9dbe0-d554-11e3-914f-12725f8f377c",
-  "client_integration_id": "1074"
+  "client_integration_id": "1074",
+  "triggered_by": "pshr"
 }
 ```
 **OR**
@@ -16,12 +17,15 @@ The notification messages are very simple.  They look something like this:
   <action>updated</action>
   <id>a6c9dbe0-d554-11e3-914f-12725f8f377c</id>
   <client-integration-id>1074</client-integration-id>
+  <triggerd-by>pshr</triggerd-by>
 </hash>
 ```
 This indicates entity a6c9dbe0-d554-11e3-914f-12725f8f377c has been modified in some way:
 one or more of its descendant entities/fields has been created, deleted, and/or updated.
 To learn the new state, the partner system should perform a `GET` request for that entity.
 (Note: The entity is guaranteed to be a root entity.)
+
+`triggered_by` is the permalink of the system making the change (or creating the new record). You can discover more about the triggering system via the [[Systems]] endpoint.
 
 ### Endpoints
 Partner systems will need to have an http or https endpoint that can receive notification messages.
