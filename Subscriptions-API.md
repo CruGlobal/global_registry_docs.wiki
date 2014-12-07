@@ -20,7 +20,7 @@ The notification messages are very simple.  They look something like this:
   <triggerd-by>pshr</triggerd-by>
 </hash>
 ```
-This indicates entity a6c9dbe0-d554-11e3-914f-12725f8f377c has been modified in some way:
+This indicates entity `a6c9dbe0-d554-11e3-914f-12725f8f377c` has been modified in some way:
 one or more of its descendant entities/fields has been created, deleted, and/or updated.
 To learn the new state, the partner system should perform a `GET` request for that entity.
 (Note: The entity is guaranteed to be a root entity.)
