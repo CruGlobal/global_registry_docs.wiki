@@ -24,7 +24,8 @@ GET /relationship_types
                 "entity_type": "person",
                 "relationship_name": "wife"
             },
-            "relationship_entity_type_id": "2c8244ec-346a-11e4-a7c0-e3d3f75d53d0"
+            "relationship_entity_type_id": "2c8244ec-346a-11e4-a7c0-e3d3f75d53d0",
+            "is_editable": true
         },
         ...
     ],
