@@ -10,7 +10,7 @@ GET    | /measurement_types
 GET /measurement_types
 ```
 
-Note that by default, measurements for the current time period are returned.
+Note that by default, measurements for the current time period are also returned.
 
 ```json
 {
