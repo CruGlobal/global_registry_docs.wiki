@@ -12,6 +12,8 @@ GET /measurement_types
 
 Note that by default, measurements for the current time period are also returned.
 
+The `dimension` attribute of measurements will be shown, if present.
+
 ```json
 {
     "measurement_types": [
