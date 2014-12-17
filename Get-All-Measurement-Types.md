@@ -37,7 +37,8 @@ Note that by default, measurements for the current time period are also returned
             "name": "ActualReportingNodes",
             "perm_link": "LMI",
             "related_entity_type_id": "896e2bae-e0d6-11e3-920e-12725f8f377c",
-            "unit": "people"
+            "unit": "people",
+            "is_editable": true
         },
         ...
 ```
