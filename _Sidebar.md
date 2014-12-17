@@ -29,5 +29,6 @@
   * [[Get Measurement Type]]
   * [[Search Measurement Types]]
 * [[Measurements]]
+  * [[Get Measurement]]
   * [[Create Measurement]]
   * [[Delete Measurement]]
