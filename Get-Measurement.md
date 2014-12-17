@@ -1,0 +1,1 @@
+Measurements are retrieved using the endpoint for [[Measurement Types]].
