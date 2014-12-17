@@ -8,6 +8,8 @@ POST   | /measurements
 
 The POST body usually contains `period`, `related_entity_id`, and `measurement_type_id`, and must contain a `value`. If `period` is omitted, the value of the earliest existing measurement period will be replaced. If `related_entity_id` and/or `measurement_type_id` is omitted, the existing measurement in the proper period will be replaced.
 
+An optional string, `dimension`, may also be provided to further distinguish measurements.
+
 ```json
 {
   "measurement": {
