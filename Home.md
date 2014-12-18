@@ -19,6 +19,7 @@
   * [[Search Relationship Types]]
 * [[Relationships]]
   * [[Create Relationship]]
+  * [[Update Relationship]]
 * [[Subscriptions|Subscriptions-API]]
 * [[Systems]]
   * [[Get All Systems]]
