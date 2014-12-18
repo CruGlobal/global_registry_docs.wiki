@@ -7,3 +7,4 @@
 There is no endpoint for Relationships. Rather, Relationships are expressed as attributes of [[Entities]] and are manipulated with that endpoint.
 
 * [[Create Relationship]]
+* [[Update Relationship]]
