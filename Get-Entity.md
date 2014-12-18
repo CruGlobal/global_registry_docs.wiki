@@ -26,7 +26,7 @@ GET /entities/fc30455b-a488-4aac-a791-f6692f627fbc
             "address": {
                 "id": "6d8992e6-7908-4140-874d-02825cb3c730",
                 "country": "UK",
-                "client_integration_id": "456"
+                "parent_id": "fc30455b-a488-4aac-a791-f6692f627fbc"
             },
             "client_integration_id": "123"
         }
