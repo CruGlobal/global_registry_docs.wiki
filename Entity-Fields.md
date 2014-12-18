@@ -2,13 +2,32 @@
 
 The `GET /entities` endpoint supports the ability to return a subset of the available fields (attributes) for each entity. If you mention only the fields you want, the response will be smaller and easier to parse.
 
-Note, however, that the order of fields in the response can not be controlled.
+Note, however, that the order of fields in the response can not be controlled. Also, fields with an empty value or no value are never returned in the response.
 
 ### Comma-separated List
 
-Mention all desired fields in one comma-separated list:
+Mention all desired fields in one comma-separated list with no spaces:
 
-`fields=first_name,last_name,address.*`
+`fields=first_name,last_name`
 
 If the fields parameter is repeated, only the last occurrence will be honored.
 
+To return all sub-fields of a field like address or email_address, use the glob syntax:
+
+`fields=first_name,last_name,address.*`
+
+The default is `fields=*`, which returns all fields.
+
+### Relationships
+
+Mention all desired relationships in the same list:
+
+`fields=first_name,last_name,ministry:relationship,wife:relationship`
+
+Use the glob syntax to return all relationships:
+
+`fields=first_name,last_name,*:relationship`
+
+The default `fields=*` does **not** return any relationships. For all fields and all relationships, you must explicitly state:
+
+`fields=*,*:relationship`
