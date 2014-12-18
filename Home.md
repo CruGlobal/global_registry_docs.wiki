@@ -2,6 +2,7 @@
 * [[Entities]]
   * [[Search Entities]]
   * [[Entity Filters]]
+  * [[Entity Fields]]
   * [[Get Entity]]
   * [[Create Entity]]
   * [[Update Entity]]
