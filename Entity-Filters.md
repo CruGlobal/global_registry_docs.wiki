@@ -52,7 +52,9 @@ Filters of different kinds imply a logical AND. Filters of the same kind, howeve
 
 | Filter | Explanation |
 | ------ | ----------- |
-| filters[name:exists] | Attribute is set |
-| filters[name:not_exists] | Attribute is not set |
-| filters[some:relationship:exists] | Relationship exists |
-| filters[some:relationship:not_exists] | Relationship does not exist |
+| filters[name:exists] | Property is set |
+| filters[name:not_exists] | Property is not set |
+| filters[ministry:relationship:exists] | Relationship exists |
+| filters[ministry:relationship:not_exists] | Relationship does not exist |
+| filters[ministry:relationship:role:exists] | Relationship exists and property (named "role" in this case) is set |
+| filters[ministry:relationship:role:not_exists] | Relationship exists but property is not set | 
