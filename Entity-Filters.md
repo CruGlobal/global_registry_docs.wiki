@@ -24,6 +24,13 @@ You may use logical NOT in many cases. The following examples return the inverse
 | filters[name:not_begins]=Fred | Name does not begin with "fred" |
 | filters[name:not_ends]=fred | Name does not end with “fred” |
 
+Filters of different kinds imply a logical AND. Filters of the same kind, however, imply a logical OR, but must be provided as an array:
+
+| Filter | Explanation |
+| ------ | ----------- |
+| filters[first_name]=John&filters[last_name]=Doe | First name is John **and** last name is Doe |
+| filters[first_name][]=John&filters[first_name][]=Sue | First name is either John **or** Sue |
+
 ### System Filters
 
 | Filter | Explanation |
