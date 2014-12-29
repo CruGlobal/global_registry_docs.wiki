@@ -43,10 +43,10 @@ Filters of different kinds imply a logical AND. Filters of the same kind, howeve
 
 | Filter | Explanation |
 | ------ | ----------- |
-| filters[wife:relationship][first_name]=wilma | return people with a wife relationship, where the related entity has a first name "wilma". |
-| filters[wife:relationship][first_name:not]=wilma | return people with a wife relationship, where the related entity is not named "wilma". |
-| filters[ministry:relationship:role]=Director | return anyone who is a director (of any ministry. "role" is a field that sits on the _relationship entity for ministry_person. |
-| filters[ministry:relationship:role:not]=Director | return anyone whose ministry role is something other than director. |
+| filters[wife:relationship][first_name]=wilma | Return people with a wife relationship, where the related entity has a first name "wilma". |
+| filters[wife:relationship][first_name:not]=wilma | Return people with a wife relationship, where the related entity is not named "wilma". |
+| filters[ministry:relationship:role]=Director | Return anyone who is a director (of any ministry. "role" is a field that sits on the _relationship entity for ministry_person. |
+| filters[ministry:relationship:role:not]=Director | Return anyone whose ministry role is something other than director. |
 
 ### Existence filters
 
