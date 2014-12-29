@@ -13,6 +13,17 @@ Note: Searches will always be performed in a case insensitive manner.
 | filters[name:begins]=Fred | Name begins with "fred" |
 | filters[name:ends]=fred | Name ends with “fred” |
 
+### Logical filters
+
+You may use logical NOT in many cases. The following examples return the inverse of the above:
+
+| Filter | Explanation |
+| ------ | ----------- |
+| filters[name:not]=Freddie | Simple filter (case insensitive) |
+| filters[name:not_like]=Fred | Name does not contain "fred" (anywhere in string) |
+| filters[name:not_begins]=Fred | Name does not begin with "fred" |
+| filters[name:not_ends]=fred | Name does not end with “fred” |
+
 ### System Filters
 
 | Filter | Explanation |
@@ -26,7 +37,15 @@ Note: Searches will always be performed in a case insensitive manner.
 | Filter | Explanation |
 | ------ | ----------- |
 | filters[wife:relationship][first_name]=wilma | return people with a wife relationship, where the related entity has a first name "wilma". |
+| filters[wife:relationship][first_name:not]=wilma | return people with a wife relationship, where the related entity is not named "wilma". |
 | filters[ministry:relationship:role]=Director | return anyone who is a director (of any ministry. "role" is a property that sits on the _relationship entity for ministry_person. |
-| *filters[ministry:relationship:role][{UUID}]=Director | *return directors of a specific ministry (using the {UUID} of the related ministry) |
+| filters[ministry:relationship:role:not]=Director | return anyone whose ministry role is something other than director. |
 
-*Not yet implemented
+### Existence filters
+
+| Filter | Explanation |
+| ------ | ----------- |
+| filters[name:exists] | Attribute is set |
+| filters[name:not_exists] | Attribute is not set |
+| filters[some:relationship:exists] | Relationship exists |
+| filters[some:relationship:not_exists] | Relationship does not exist |
