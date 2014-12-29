@@ -45,16 +45,18 @@ Filters of different kinds imply a logical AND. Filters of the same kind, howeve
 | ------ | ----------- |
 | filters[wife:relationship][first_name]=wilma | return people with a wife relationship, where the related entity has a first name "wilma". |
 | filters[wife:relationship][first_name:not]=wilma | return people with a wife relationship, where the related entity is not named "wilma". |
-| filters[ministry:relationship:role]=Director | return anyone who is a director (of any ministry. "role" is a property that sits on the _relationship entity for ministry_person. |
+| filters[ministry:relationship:role]=Director | return anyone who is a director (of any ministry. "role" is a field that sits on the _relationship entity for ministry_person. |
 | filters[ministry:relationship:role:not]=Director | return anyone whose ministry role is something other than director. |
 
 ### Existence filters
 
 | Filter | Explanation |
 | ------ | ----------- |
-| filters[name:exists] | Property is set |
-| filters[name:not_exists] | Property is not set |
+| filters[name:exists] | Field is set |
+| filters[address][country:exists] | Specific sub-field is set |
+| filters[address:exists] | Any sub-field is set |
+| filters[name:not_exists] | Field is not set |
 | filters[ministry:relationship:exists] | Relationship exists |
 | filters[ministry:relationship:not_exists] | Relationship does not exist |
-| filters[ministry:relationship:role:exists] | Relationship exists and property (named "role" in this case) is set |
-| filters[ministry:relationship:role:not_exists] | Relationship exists but property is not set | 
+| filters[ministry:relationship:role:exists] | Relationship exists and field is set |
+| filters[ministry:relationship:role:not_exists] | Relationship exists but field is not set | 
