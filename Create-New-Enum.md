@@ -1,6 +1,30 @@
-## Overview
+## Newer method
 
-Creating a new template for enumerations (that is, a fixed list of possible values) is a three-step process:
+Creating a new template for enumerations (that is, a fixed list of possible values) is similar to creating any other [[Entity Type|Create-New-Entity-Type]]. The field_type is "enum", and the list of possible enum_values must be provided as well.
+
+Also, the UUID of a root Entity Type like `person` or `ministry` must be provided as the parent_id.
+
+As with other Entity Types, you may provide a description.
+
+```
+POST /entity_types
+```
+
+```json
+{
+    "entity_type": {
+        "name": "search_engine",
+        "field_type": "enum",
+        "parent_id": "{UUID of person Entity Type}",
+        "description": "Name of your favorite Web search engine",
+        "enum_values": [ "Google", "Baidu", "Yahoo!", "Bing" ]
+    }
+}
+```
+
+## Older method
+
+Creating an enum used to be a three-step process:
 
   1. Create the enum_values Entity Type
   2. Create the enum Entity Type
