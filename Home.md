@@ -21,6 +21,7 @@
   * [[Create Relationship]]
   * [[Update Relationship]]
 * [[Subscriptions|Subscriptions-API]]
+* [[Security]]
 * [[Systems]]
   * [[Get All Systems]]
   * [[Get System]]
