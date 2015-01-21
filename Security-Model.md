@@ -1,4 +1,4 @@
-## Security model
+## Security Model
 Row level security is enforced in two ways:
 * **Implicit**: Each Entity Type has a `data_visibility` value of `private`, `public`, or `shared_ownership`. The default is `public`.
   * `public`: Any system can see data created for this entity type by any other system. This default is great for sharing general ministry information across systems (like names and locations of ministries).
