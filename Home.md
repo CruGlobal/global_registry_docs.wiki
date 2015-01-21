@@ -29,7 +29,7 @@
   * [[Create Relationship]]
   * [[Update Relationship]]
 * [[Subscriptions|Subscriptions-API]]
-* [[Security]]
+* [[Security Model]]
 * [[Systems]]
   * [[Get All Systems]]
   * [[Get System]]
