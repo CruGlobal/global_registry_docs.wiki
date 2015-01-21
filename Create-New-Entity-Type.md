@@ -49,7 +49,7 @@
 </tr>
 <tr>
 <td>integer</td>
-<td>When json is output, anything with a field_type of `integer` will be rendered as such</td>
+<td>When json is output, anything with a field_type of <code>integer</code> will be rendered as such</td>
 </tr>
 <tr>
 <td>decimal</td>
@@ -57,7 +57,7 @@
 </tr>
 <tr>
 <td>string</td>
-<td>Normal string type data that can be of any length. Technically you can use `string` for all your values, but doing so makes it harder to validate input</td>
+<td>Normal string type data that can be of any length. Technically you can use <code>string</code> for all your values, but doing so makes it harder to validate input</td>
 </tr>
 <tr>
 <td>date</td>
@@ -69,7 +69,7 @@
 </tr>
 <tr>
 <td>enum & enum_values</td>
-<td>This type of field stores a list of valid values for something. For example, gender should always be 'Male' or 'Female' (unless you're facebook). To enforce this, we create an entity_type called `gender` with a field_type of `enum_values`. Then on the `person` entity_type, there is a field (child entity_type) also called `gender` with a field_type of `enum`</td>
+<td>This type of field stores a list of valid values for something. For example, gender should always be 'Male' or 'Female' (unless you're facebook). To enforce this, we create an entity_type called <code>gender</code> with a field_type of <code>enum_values</code>. Then on the <code>person</code> entity_type, there is a field (child entity_type) also called <code>gender</code> with a field_type of <code>enum</code></td>
 </tr>
 <tr>
 <td>email</td>
@@ -83,11 +83,11 @@
 <td>data_visibility</td>
 <td>string</td>
 <td>
-`public`, `private`, or `shared_ownership`. See [[Security Model]] for more information.
+<code>public</code>, <code>private</code>, or <code>shared_ownership</code>. See [[Security Model]] for more information.
 </td>
 </tr>
 <tr>
-<td>descriptio</td>
+<td>description</td>
 <td>string</td>
 <td>
 *
@@ -97,7 +97,7 @@
 <td>parent_id</td>
 <td>uuid</td>
 <td>
-Value will get validated to ensure it matches the id of an existing `entity_type` with a `field_type` of `entity`.
+Value will get validated to ensure it matches the id of an existing <code>entity_type</code> with a <code>field_type</code> of <code>entity</code>.
 </td>
 </tr>
 </tbody>
