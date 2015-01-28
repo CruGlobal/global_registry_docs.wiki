@@ -1,3 +1,5 @@
+The `create` endpoint will attempt to match the record being posted with existing data and perform an update rather than create a new entity. There are a number of ways a match can be detected. See [[Entity Matching]] for more information. 
+
 ## Request
 
 Method | Endpoint
