@@ -1,0 +1,39 @@
+One of the primary features of Global Registry is it's ability to detect and associate data from multiple systems that relates to the same entity. The most common use for this is sharing information about a `person`. When a system posts an entity to the [[Create Entity]] endpoint, Global Registry will attempt to match an existing record in the following ways (applied in order, once a match is found the other methods are skipped):
+
+1. `client_integration_id` - Since `client_integration_id` is a required field, it is available for matching on every create request. Some systems don't store the id that GR returns and simply use the create endpoint to submit updates. If the system sending the request has previously sent a request with the same `client_integration_id` for the same `entity_type`, this match will succeed.
+
+2. `linked_identities` - If you're posting a new record to GR and your system knows what the primary key for that entity in another system that also uses GR, you can included the other system's id in your POST request. GR will use those `linked_identities` to look for an existing record before creating a new record. You can pass multiple `linked_identities` (as many as you have available) as a list where the key is the permalink of the system and the value is the `client_integration_id` for that system.
+
+Example request:
+```json
+{
+    "entity": {
+        "person": {
+            "first_name": "John",
+            "last_name": "Doe",
+            "gender": "Male",
+            "client_integration_id": "123",
+            "linked_identities": {
+                "pshr": "0123456",
+                "siebel": "3-feadf"
+            }
+        }
+    }
+}
+```
+**OR**
+```xml
+<entity>
+  <person>
+    <first-name>John</first-name>
+    <last-name>Doe</last-name>
+    <gender>Male</gender>
+    <client-integration-id>123</client-integration-id>
+    <linked-identities>
+      <pshr>0123456</pshr>
+      <siebel>3-feadf</siebel>
+    </linked-identities>
+  </person>
+</entity>
+
+```
