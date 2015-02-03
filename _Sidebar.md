@@ -28,6 +28,7 @@
 * [[Relationships]]
   * [[Create Relationship]]
   * [[Update Relationship]]
+  * [[Delete Relationship]]
 * [[Subscriptions|Subscriptions-API]]
 * [[Security Model]]
 * [[Systems]]
