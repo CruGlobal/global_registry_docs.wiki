@@ -14,6 +14,7 @@ filters[at_date] | date | Return measurements for this date only. Must be in the
 filters[period_from]<br>filters[period_to] | date | Return measurements between these two periods, inclusive. Use the YYYY-MM format. If period_to is specified, then period_from must be specified as well.
 filters[related_entity_id] | UUID | Return measurements for this specific entity only.
 filters[perm_link] | string | Only return Measurement Types that match this string in the perm_link field.
+show_detail | boolean<br>_optional_ | You can optionally pass an URL parameter of `show_detail=true`. Doing so will return `created_by` (a system_id) and `updated_at` (a timestamp) for each measurement.
 
 ## Response
 
