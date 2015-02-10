@@ -94,6 +94,13 @@
 </td>
 </tr>
 <tr>
+<td>unique_value</td>
+<td>boolean</td>
+<td>
+If <code>true</code>, GR will enforce unique values for this entity_type for a given system. This also allows this entity_type to be used for [[matching|Entity Matching]].
+</td>
+</tr>
+<tr>
 <td>parent_id</td>
 <td>uuid</td>
 <td>
