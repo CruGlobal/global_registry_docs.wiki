@@ -7,7 +7,7 @@
   * [[Create Entity]]
   * [[Update Entity]]
   * [[Delete Entity]]
-  * [[Entity-Matching]]
+  * [[Entity Matching]]
 * [[Entity Types]]
   * [[Get All Entity Types]]
   * [[Create New Entity Type]]
