@@ -2,7 +2,7 @@ One of the primary features of Global Registry is it's ability to detect and ass
 
 1. `client_integration_id` - Since `client_integration_id` is a required field, it is available for matching on every create request. Some systems don't store the id that GR returns and simply use the create endpoint to submit updates. If the system sending the request has previously sent a request with the same `client_integration_id` for the same `entity_type`, this match will succeed.
 
-2. `linked_identities` - If you're posting a new record to GR and your system knows what the primary key for that entity in another system that also uses GR, you can included the other system's id in your POST request. GR will use those `linked_identities` to look for an existing record before creating a new record. You can pass multiple `linked_identities` (as many as you have available) as a list where the key is the permalink of the system and the value is the `client_integration_id` for that system.
+2. `linked_identities` - If you're posting a new record to GR and your system knows what the primary key for that entity in another system that also uses GR, you can included the other system's client_integration_id in your POST request. GR will use those `linked_identities` to look for an existing record before creating a new record. In addition to matching on client_integration_id, you can also match on any entity_type that has been defined as containing unique values (see [[Create New Entity Type]] for more information). You can pass multiple `linked_identities` (as many as you have available) as a list where the key is the permalink of the system and the value is a hash of fields and values you want to match on.
 
 Example request:
 ```json
@@ -14,8 +14,8 @@ Example request:
             "gender": "Male",
             "client_integration_id": "123",
             "linked_identities": {
-                "pshr": "0123456",
-                "siebel": "3-feadf"
+                "pshr": {"employee_id": "0123456"},
+                "siebel": {"client_integration_id": "3-feadf"}
             }
         }
     }
@@ -30,8 +30,12 @@ Example request:
     <gender>Male</gender>
     <client-integration-id>123</client-integration-id>
     <linked-identities>
-      <pshr>0123456</pshr>
-      <siebel>3-feadf</siebel>
+      <pshr>
+        <employee-id>0123456</employee-id>
+      </pshr>
+      <siebel>
+        <client-integration-id>3-feadf</client-integration-id>
+      </siebel>
     </linked-identities>
   </person>
 </entity>
