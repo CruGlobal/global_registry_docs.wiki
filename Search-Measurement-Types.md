@@ -6,7 +6,7 @@ GET    | /measurement_types
 
 #### Parameters
 
-Any individual filter parameter is optional, but at least one is required to narrow the search results.
+Any individual filter parameter is optional, but at least one is required to narrow the search results. If you do not specify `at_date` or `period_from`, the current period (today's day or month or year) is assumed.
 
 Name | Type | Description
 ---- |:----:| -----------
