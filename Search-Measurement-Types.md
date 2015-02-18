@@ -15,6 +15,8 @@ filters[period_from]<br>filters[period_to] | date | Return measurements between 
 filters[related_entity_id] | UUID | Return measurements for this specific entity only.
 filters[perm_link] | string | Only return Measurement Types that match this string in the perm_link field.
 filters[created_at]<br>filters[updated_at] | date | Return measurements initially created (or most recently updated) on or after this date only. Use the YYYY-MM-DD format.
+filters[dimension] | string | Return measurements with dimension that exactly matches this string.
+filters[dimension:like] | string | Return measurements with dimension that contains this string (case insensitive)
 show_detail | boolean<br>_optional_ | You can optionally pass an URL parameter of `show_detail=true`. Doing so will return `created_by` (a system_id) and `updated_at` (a timestamp) for each measurement.
 
 ## Response
