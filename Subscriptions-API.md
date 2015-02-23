@@ -8,7 +8,8 @@ The notification messages are very simple.  They look something like this:
   "action": "updated",
   "id": "a6c9dbe0-d554-11e3-914f-12725f8f377c",
   "client_integration_id": "1074",
-  "triggered_by": "pshr"
+  "triggered_by": "pshr",
+  "entity_type": "person"
 }
 ```
 **OR**
@@ -18,6 +19,7 @@ The notification messages are very simple.  They look something like this:
   <id>a6c9dbe0-d554-11e3-914f-12725f8f377c</id>
   <client-integration-id>1074</client-integration-id>
   <triggerd-by>pshr</triggerd-by>
+  <entity-type>person</entity-type>
 </hash>
 ```
 This indicates entity `a6c9dbe0-d554-11e3-914f-12725f8f377c` has been modified in some way:
