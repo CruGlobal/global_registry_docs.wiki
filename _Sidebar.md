@@ -23,6 +23,7 @@
   * [[Create Measurement]]
   * [[Delete Measurement]]
 * [[Relationship Types]]
+  * [[Create New Relationship Type]]
   * [[Get All Relationship Types]]
   * [[Get Relationship Type]]
   * [[Search Relationship Types]]
