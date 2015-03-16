@@ -1,4 +1,4 @@
-There are certain use cases where it is necessary for one system to completely trust another system it's data. One example of this is when System B wants to be automatically notified of any people added to System A, then also add those people in System B (this is often seen in an on-boarding process).
+There are certain use cases where it is necessary for one system to completely trust another system's data. One example of this is when System B wants to be automatically notified of any people added to System A, then also add those people in System B (this is often seen in an on-boarding process).
 
 To facilitate this, System A can create a `TrustRelationship` indicating that it trusts System B.
 
