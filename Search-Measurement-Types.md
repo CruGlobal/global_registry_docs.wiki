@@ -14,6 +14,7 @@ filters[at_date] | date | Return measurements for this date only. Must be in the
 filters[period_from]<br>filters[period_to] | date | Return measurements between these two periods, inclusive. Use the YYYY-MM format. If period_to is specified, then period_from must be specified as well.
 filters[related_entity_id] | UUID | Return measurements for this specific entity only.
 filters[perm_link] | string | Only return Measurement Types that match this string in the perm_link field.
+filters[created_by] | UUID | Return measurements created by this specific system only.
 filters[created_at]<br>filters[updated_at] | date | Return measurements initially created (or most recently updated) on or after this date only. Use the YYYY-MM-DD format.
 filters[dimension] | string | Return measurements with dimension that exactly matches this string.
 filters[dimension:like] | string | Return measurements with dimension that contains this string (case insensitive)
