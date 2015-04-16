@@ -20,9 +20,12 @@ This is a JSON example that shows the possible attributes that can be changed:
     "system": {
         "name": "System Name",
         "associated_ministry_entity_id": "01234567-89ab-cdef-0123-456789abcdef",
-        "systems_i_trust": "01234567-89ab-cdef-0123-456789abcdef",
         "contact_name": "John Smith",
-        "contact_email": "john.smith@example.com"
+        "contact_email": "john.smith@example.com",
+        "trusted_ips": [
+            "1.2.3.4",
+            "5.6.7.8"
+        ]
     }
 }
 ```
