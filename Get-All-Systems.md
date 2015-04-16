@@ -14,18 +14,22 @@ GET /systems
 {
     "systems": [
         {
-            "created_at": "2014-07-18T12:32:48.029Z",
-            "id": "a03f55c8-0e77-11e4-a67c-12543788cf06",
-            "name": "oib_root",
-            "systems_i_trust": [],
-            "updated_at": "2014-08-04T18:41:57.594Z"
+            "id": "4686168e-3f37-11e4-a741-12c37bb2d521",
+            "name": "mark knutsen",
+            "created_at": "2014-09-18T13:25:36.678Z",
+            "updated_at": "2015-04-09T18:59:07.680Z",
+            "contact_name": "Mark Knutsen",
+            "contact_email": "mark.knutsen@cru.org",
+            "permalink": "mark_knutsen"
         },
         {
-            "created_at": "2014-05-06T16:14:27.398Z",
-            "id": "a6ca16be-d554-11e3-ac7c-12725f8f377c",
-            "name": "Global Profile",
-            "systems_i_trust": [],
-            "updated_at": "2014-08-04T18:42:01.859Z"
+            "id": "14e696a6-e443-11e4-8e77-12c37bb2d521",
+            "name": "mark test",
+            "created_at": "2015-04-16T14:15:49.256Z",
+            "updated_at": "2015-04-16T14:16:21.523Z",
+            "contact_name": "Mark Knutsen",
+            "contact_email": "mark.knutsen@cru.org",
+            "permalink": "mark_test"
         },
         ...
     ]
