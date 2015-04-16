@@ -13,28 +13,37 @@ Name | Type | Description
 ## Response
 
 ```
-GET /systems/4686168e-3f37-11e4-a741-12c37bb2d521
+GET /systems/14e696a6-e443-11e4-8e77-12c37bb2d521
 ```
 
 ```json
 {
     "system": {
-        "access_token": "your_access_token",
-        "created_at": "2014-09-18T13:25:36.678Z",
-        "id": "4686168e-3f37-11e4-a741-12c37bb2d521",
-        "is_trusted": false,
-        "name": "mark knutsen",
+        "id": "14e696a6-e443-11e4-8e77-12c37bb2d521",
+        "name": "mark test",
+        "created_at": "2015-04-16T14:15:49.256Z",
+        "updated_at": "2015-04-16T14:16:21.523Z",
+        "contact_name": "Mark Knutsen",
+        "contact_email": "mark.knutsen@cru.org",
+        "permalink": "mark_test",
         "root": false,
-        "systems_i_trust": [],
-        "updated_at": "2014-09-18T13:27:19.308Z"
+        "is_trusted": false,
+        "access_token": "your_access_token",
+        "trusted_ips": [
+            "208.31.255.33"
+        ]
     }
 }
 ```
 
-Note that if you are `"root": false` and you are not querying your own System, the API will only return the id, name, created_at, updated_at, and systems_i_trust fields.
+Note that if you are `"root": false` and you are not querying your own System, the API will only return the id, name, created_at, updated_at, contact_name, contact_email, and permalink fields.
 
 #### Error Responses
 
 If the {system_id} is malformed, the API will return HTTP 400 (Bad Request).
 
-If a System with {system_id} does not exist, the API will return results for your System instead (the one associated with your `access_token`).
+If a System with {system_id} does not exist, the API will return results for your System instead (the one associated with your `access_token`). Therefore, to discover your own System id if you don't know it, issue a request like this:
+
+```
+GET /systems/deadbeef-dead-beef-dead-beefdeadbeef
+```
