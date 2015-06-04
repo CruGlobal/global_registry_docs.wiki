@@ -37,6 +37,7 @@ Filters of different kinds imply a logical AND. Filters of the same kind, howeve
 | ------ | ----------- |
 | filters[owned_by]=all | Returns field values from all systems |
 | filters[owned_by]={UUID} | Returns field values from a specific system identified by {UUID} in the form xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx |
+| filters[owned_by]={permalink} | Returns field values from a specific system identified by the systems {permalink} |
 | filters[owned_by][]={UUID1}&filters[owned_by][]={UUID2} | Returns field values from multiple systems |
 
 ### Relationship Filters
