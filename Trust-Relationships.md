@@ -51,7 +51,7 @@ GET   | /systems/trust_relationships
     {
       "id": "d79c57ef-2ae3-4101-9301-65e397c8160e",
       "source_system_id": "2cbf287c-4c23-11e5-ac84-129bd0521531",
-      "trusted_system_id": "a6c9f15c-d554-11e3-8283-12725f8f377c"
+      "trusted_system_id": "95ce076d-8444-41a1-8184-090893aa5f5f"
     }
   ]
 }
