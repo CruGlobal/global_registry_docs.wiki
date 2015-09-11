@@ -32,12 +32,14 @@ To learn the new state, the partner system should perform a `GET` request for th
 ### Endpoints
 Partner systems will need to have an http or https endpoint that can receive notification messages.
 
+Global Registry will use an exponential backoff pattern to re`POST` notification messages to any endpoint that does not reply with a `200`.
+
 ## Subscription
 To subscribe to modification notifications,
 send a `POST` to `/subscriptions` with the parameters described below.
 
 Global Registry will then send a 'confirmation' message to your endpoint via a `POST` request.
-You or your system must then send a `GET` request to the `subscribe_url` contained in that confirmation message. If your system does not visit the `subscribe_url` within 24 hours, your subscription will be deleted. Your endpoint must also respond to the confirmation message with a `200` response code or your subscription will be deleted. After the initial confirmation, Global Registry will use an exponential backoff pattern to continue to `POST` messages to your endpoint if it does not reply with a `200`. 
+You or your system must then send a `GET` request to the `subscribe_url` contained in that confirmation message. If your system does not visit the `subscribe_url` within 24 hours, your subscription will be deleted. Your endpoint **must** also respond to the confirmation message with a `200` response code or your subscription will be deleted.
 
 The message posted to your system will look like this:
 
