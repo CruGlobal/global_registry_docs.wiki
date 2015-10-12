@@ -41,3 +41,13 @@ Example request:
 </entity>
 
 ```
+
+3. `authentication` - Implicitly matching on authentication. For example, matching a person entity having authentication object with name `relay_guid` and value `12345678-9012-3456-7890-123456789012`:
+
+```
+        "authentication": {
+          "id": "12345678-0af5-11e5-a49b-12543788cf06",
+          "relay_guid": "12345678-9012-3456-7890-123456789012",
+          "parent_id": "12345678-5a14-11e4-bd45-12543788cf06"
+        }
+```
