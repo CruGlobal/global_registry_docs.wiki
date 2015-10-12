@@ -14,7 +14,7 @@ Example request:
             "gender": "Male",
             "client_integration_id": "123",
             "linked_identities": {
-                "pshr": {"employee_id": "0123456"},
+                "pshr": {"account_number": "0123456"},
                 "siebel": {"client_integration_id": "3-feadf"}
             }
         }
