@@ -1,4 +1,4 @@
-#What is the Global Registry (in a nutshell)?
+#The Global Registry
 
 The global-registry is a specialised data-warehouse designed to store information about our ministry and staff. Information about our ministry is currently stored numerous isolated systems. By integrating with Global Registry:
 
