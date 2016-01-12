@@ -3,22 +3,6 @@ Entities and Entity Types are the most important concepts in the Global Registry
 
 ##Entity Type
 
-person
-
-├ ── client_integration_id
-
-├ ── first_name
-
-├ ── last_name
-
-└ ── email_address
-
-       ├ ── email
-
-       ├ ── primary
- 
-       └ ── location
-
 <pre>
         <code style="font-size: large;">
 person
@@ -49,6 +33,19 @@ Entity Types that begin with an underscore, are reserved for collecting "system 
 * _relationships contains relationship entities. When two entities are related together (eg a person has a ministry relationship to a team), and entity is automatically created to represent the entity itself. This allows additional data to be collected agains this entity. Relationship entities behave exactly like enitties - except that they are automatically created and stored in a special folder.
 
 #Entity
+
+<pre>
+<code style="font-size: large;">
+├──id: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+├──client_integration_id: 1234
+├──first_name: "Joe"
+├──last_name: Blogs
+└──email_address
+   ├──email: joe@bloggs.com
+   ├──primary: true
+   └──location: home
+</code>
+</pre>
 
 Entities store the actual data/information about a specific object (eg a person or ministry). Each systems entity data is stored independently.
 
