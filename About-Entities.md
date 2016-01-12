@@ -19,6 +19,20 @@ person
  
        └ ── location
 
+<pre>
+        <code style="font-size: large;">
+person
+├──client_integration_id
+├──first_name
+├──last_name
+└──email_address
+   ├──email
+   ├──primary
+   └──location
+</code>
+</pre>
+
+
 Entity Types define the stucture of an entity. All systems share the same definition of a person
 
 For example, this simplified definition of a person shows the fields and child_entities that are contained within the definition of a person. Entity Types can be customized using the API, or via the UI ()on the EntityTypes page of this website). All entitiy types are available to all systems.
