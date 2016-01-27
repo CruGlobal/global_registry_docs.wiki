@@ -12,7 +12,7 @@ Name | Type | Description
 ---- |:----:| -----------
 filters[at_date] | date | Return measurements for this date only. Must be in the YYYY-MM-DD format.
 filters[period_from]<br>filters[period_to] | date | Return measurements between these two periods, inclusive. Use the YYYY-MM format. If period_to is specified, then period_from must be specified as well.
-filters[related_entity_id] | UUID | Return measurements for this specific entity only.
+filters[related_entity_type_id] | UUID | Return measurements for this specific entity type only.
 filters[perm_link] | string | Only return Measurement Types that match this string in the perm_link field.
 filters[created_by] | UUID | Return measurements created by this specific system only.
 filters[created_at]<br>filters[updated_at] | date | Return measurements initially created (or most recently updated) on or after this date only. Use the YYYY-MM-DD format.
@@ -23,7 +23,7 @@ show_detail | boolean<br>_optional_ | You can optionally pass an URL parameter o
 ## Response
 
 ```
-GET /measurement_types?filters[at_date]=2014-07-04&filters[perm_link]=LMI&filters[related_entity_id]=332a1aec-f1fb-11e3-bcb3-12725f8f377c
+GET /measurement_types?filters[at_date]=2014-07-04&filters[perm_link]=LMI&filters[related_entity_type_id]=332a1aec-f1fb-11e3-bcb3-12725f8f377c
 ```
 
 In this example, results are filtered to show only measurements for 2014/7/4. This includes any _monthly_ measurements for 2014/7, and any _yearly_ measurements for 2014. The results are further filtered to show Measurement Types with a perm_link of "LMI", and measurements for a specific entity.
