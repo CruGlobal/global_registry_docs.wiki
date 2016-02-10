@@ -64,10 +64,12 @@ If an update occurred (based on client_integration_id) the response code will be
         "person": {
             "id": "d79c57ef-2ae3-4101-9301-65e397c8160e",
             "client_integration_id": "123",
-            "address": {
-                "id": "1a312c8b-c3e0-4c62-b8af-37bf7c3bea41",
-                "client_integration_id": "456"
-            }
+            "address": [
+                {
+                    "id": "1a312c8b-c3e0-4c62-b8af-37bf7c3bea41",
+                    "client_integration_id": "456"
+                }
+            ]
         }
     }
 }
