@@ -1,5 +1,4 @@
 #Systems
-Documentation coming soon!
 
 All data in the Global Registry is associated with a system. Before you can interact with the Global Registry you must register your system.
 
@@ -7,7 +6,7 @@ All data in the Global Registry is associated with a system. Before you can inte
 Each system has its own access token - which is passed in every call to the Global Registry. If you believe that your access token has been compromised, you should reset it immediately on the systems page of this website. You can also reset your key using the API.
 
 ##Multiple Systems
-Every ministry/country will have several different systems where their data is being hosted. You should register each system separately and register and use the approriate access token when submitting data. If you operate a multi-portal site (like Wordpress.org or Drupal), each portal should use its own token.
+Every ministry/country will have several different systems where their data is being hosted. You should register each system separately and register and use the appropriate access token when submitting data. If you operate a multi-portal site (like Wordpress.org or Drupal), each portal should use its own token.
 
 ##Root Systems
 Root systems have elevated permissions with Global Registry. These should not be used for regular data entry.
