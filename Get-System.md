@@ -8,7 +8,7 @@ GET    | /systems/{system_id}
 
 Name | Type | Description
 ---- |:----:| -----------
-{system_id} | UUID<br>_required_ | UUID of an existing System
+{system_id} | permalink or UUID<br>_required_ | permalink or UUID of an existing System
 
 ## Response
 
@@ -42,7 +42,7 @@ Note that if you are `"root": false` and you are not querying your own System, t
 
 If the {system_id} is malformed, the API will return HTTP 400 (Bad Request).
 
-If a System with {system_id} does not exist, the API will return results for your System instead (the one associated with your `access_token`). Therefore, to discover your own System id if you don't know it, issue a request like this:
+If you mention a UUID that does not exist, the API will return results for your System instead (the one associated with your `access_token`). Therefore, to discover your own System id if you don't know it, issue a request like this:
 
 ```
 GET /systems/deadbeef-dead-beef-dead-beefdeadbeef
