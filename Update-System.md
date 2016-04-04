@@ -8,7 +8,7 @@ PUT    | /systems/{system_id}
 
 Name | Type | Description
 ---- |:----:| -----------
-{system_id} | UUID<br>_required_ | UUID of an existing System
+{system_id} | permalink or UUID<br>_required_ | permalink or UUID of an existing System
 full_response | boolean<br>_optional_ | similar behavior to [[Update Entity]]
 
 #### Request Body
@@ -52,4 +52,4 @@ If the {system_id} is malformed, the API will return HTTP 400 (Bad Request).
 
 If the `name` is already taken by some other System, the API will return HTTP 400 (Bad Request).
 
-If a System with {system_id} does not exist, the API will update your System instead (the one associated with your `access_token`).
+If {system_id} is a UUID that does not exist, the API will update your System instead (the one associated with your `access_token`).
