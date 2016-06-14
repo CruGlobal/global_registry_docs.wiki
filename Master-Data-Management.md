@@ -30,7 +30,9 @@ When you update a person entity (or a child entity of a person that relates to t
 
 ### Retrieving and updating merged entities
 
-If your system is not subscribed to Global Registry notifications and/or your system is not listening for the merge notifications and your system is retaining the Global Registry ID's for entities, then you may end up attempting to retrieve or update a merged entity. If that happens, Global Registry will
+If your system is not subscribed to Global Registry notifications and/or your system is not listening for the merge notifications and your system is retaining the Global Registry ID's for entities, then you may end up attempting to retrieve or update a merged entity. If that happens, Global Registry will return entity with its `id` set to its new ID. The same will happen if you do an update of an entity using the old id (the update will succeed).
+
+However, if you retrieve a list of entities using the `/entities?entity_type={{entity_type}}` endpoint, all of the ids of the returned entities will be their new ids, not their old ids.
 
 ### Querying master person data
 
@@ -39,3 +41,7 @@ Master person data is stored in Global Registry as relationships between entitie
 The MDM data is created by the Global Registry itself, but it creates the data linked to a special internal GR system called named the "mdm" system. To query MDM data, it's helpful to get the id number of the MDM system, via  `GET /systems/mdm`. You may also want to get the id of the relationship between `person` and `master_person` which you can get via `GET /entity_types?filters[name]=master_person`.
 
 Once you have the MDM system id then getting just the master person id for a given person can be retrieved via a call like this: `GET /entities/{{person_entity_id}}?filters[owned_by]={{mdm_system_id}}`. You can likewise retrieve the list of person ids for a given master person by querying `GET /entities/{{master_person_entity_id}}?filters[owned_by]={{mdm_system_id}}`.
+
+### Subscribing to master person data updates
+
+
