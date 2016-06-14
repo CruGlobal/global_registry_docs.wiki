@@ -12,6 +12,11 @@ Here's and overview of how the MDM features would work:
 
 ## Querying master person data
 
+Master person data is stored in Global Registry as relationships between entities, specifically between `person` entities and `master_person` entities. To query those relationships, do the following:
+
+1. First do `GET /entity_types?filters[name]=master_person` which will return the master person entity type as well as information for the relationship between `person` and `master_person` (including the `id` field for its `relationship_type`).
+2. Then 
+
 ## Marking entities as not duplicated
 
 ## Splitting off a merged entity
