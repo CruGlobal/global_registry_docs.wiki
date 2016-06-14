@@ -40,7 +40,48 @@ Master person data is stored in Global Registry as relationships between entitie
 
 The MDM data is created by the Global Registry itself, but it creates the data linked to a special internal GR system called named the "mdm" system. To query MDM data, it's helpful to get the id number of the MDM system, via  `GET /systems/mdm`. You may also want to get the id of the relationship between `person` and `master_person` which you can get via `GET /entity_types?filters[name]=master_person`.
 
-Once you have the MDM system id then getting just the master person id for a given person can be retrieved via a call like this: `GET /entities/{{person_entity_id}}?filters[owned_by]={{mdm_system_id}}`. You can likewise retrieve the list of person ids for a given master person by querying `GET /entities/{{master_person_entity_id}}?filters[owned_by]={{mdm_system_id}}`.
+Once you have the MDM system id then getting just the master person id for a given person can be retrieved via a call like this:
+
+`GET /entities/{{person_entity_id}}?filters[owned_by]={{mdm_system_id}}` which would return a result like this:
+```
+{
+  "entity": {
+    "person": {
+      "id": "ce3d3f2c-3192-11e6-9488-acbc327a88b9",
+      "master_person:relationship": [
+        {
+          "master_person": "3347c19a-ac52-464a-aacf-644cedbf79a0",
+          "relationship_entity_id": "f67c11d2-2f32-11e6-8137-acbc327a88b9"
+        }
+      ]
+    }
+  },
+  "meta": {}
+}
+```
+
+You can likewise retrieve the list of person ids for a given master person by querying
+`GET /entities/{{master_person_entity_id}}?filters[owned_by]={{mdm_system_id}}` which would give something like this:
+```
+{
+  "entity": {
+    "master_person": {
+      "id": "3347c19a-ac52-464a-aacf-644cedbf79a0",
+      "person:relationship": [
+        {
+          "person": "7f19f372-2581-11e5-b241-12543788cf06",
+          "relationship_entity_id": "eed80d50-2f32-11e6-8137-acbc327a88b9"
+        },
+        {
+          "person": "dbea3d4a-5a17-11e4-bec4-12543788cf06",
+          "relationship_entity_id": "f79fbc6c-2f32-11e6-8137-acbc327a88b9"
+        }
+      ]
+    }
+  },
+  "meta": {}
+}
+```
 
 ### Subscribing to master person data updates
 
