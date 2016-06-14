@@ -1,6 +1,6 @@
 # Master Data Management
 
-The Global Registry has some planned ["Master Data Management"](https://en.wikipedia.org/wiki/Master_data_management) (MDM) features. Here's an overview of how they work.
+The Global Registry has some planned ["Master Data Management"](https://en.wikipedia.org/wiki/Master_data_management) (MDM) features.
 
 ## Overview
 
