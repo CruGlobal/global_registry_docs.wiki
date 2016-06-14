@@ -85,4 +85,27 @@ You can likewise retrieve the list of person ids for a given master person by qu
 
 ### Subscribing to master person data updates
 
+This assumes that your system is set subscribed to updates for the `person` entity type (see the [Subscriptions API](https://github.com/CruGlobal/global_registry_docs/wiki/Subscriptions-API) for how to subscribe).
 
+When the Global Registry determines that two person entities are likely the same person (and they don't share a system in common), then it will merge the two entities and post a subscription message with the following content where `old_id` and `new_id` would be the actual old/new ids for the merged entity:
+```
+{
+  "action":"merge"
+  "old_id":"74f5d64e-3193-11e6-9488-acbc327a88b9",
+  "new_id":"4cea5cc8-bf02-11e5-a16d-1228c4aab4b9"
+}
+```
+
+When the Global Registry thinks that a group of entities are likely the same entity (they all map to the same `master_person`), but that group of two or more entities has one or more systems in common that would prevent any of them from getting merged, then it will send each system that has entities in that group a message like this:
+```
+{
+  "action":"likely_duplicates",
+  "entities":[
+    {"client_integration_id":"1","entity_id":"073f440e-5729-11e5-91d8-12543788cf06"},
+    {"client_integration_id":"2","entity_id":"ce3d3f2c-3192-11e6-9488-acbc327a88b9"},
+    {"client_integration_id":"3","entity_id":"7f19f372-2581-11e5-b241-12543788cf06"},
+  ]
+}
+```
+
+It's the responsibility of each individual system to look at that group of two or more likely duplicated items and decide what to do with them, which may involve deleting some and consolidating information into a primary one.
