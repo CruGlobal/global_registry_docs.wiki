@@ -16,7 +16,7 @@ To return all sub-fields of a field like address or email_address, use the glob 
 
 `fields=first_name,last_name,address.*`
 
-The default is `fields=*`, which returns all fields.
+By default, all fields are returned.
 
 ### Relationships
 
@@ -28,9 +28,11 @@ Use the glob syntax to return all relationships:
 
 `fields=first_name,last_name,*:relationship`
 
-The default `fields=*` does **not** return any relationships. For all fields and all relationships, you must explicitly state:
+Specifying `fields=*` does **not** return any relationships. For all fields and all relationships, you must explicitly state:
 
 `fields=*,*:relationship`
+
+(which is the same as omitting the `fields` parameter entirely.)
 
 ### Special Fields
 
