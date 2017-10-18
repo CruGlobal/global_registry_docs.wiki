@@ -16,8 +16,6 @@ To return all sub-fields of a field like address or email_address, use the glob 
 
 `fields=first_name,last_name,address.*`
 
-By default, all fields are returned.
-
 ### Relationships
 
 Mention all desired relationships in the same list:
