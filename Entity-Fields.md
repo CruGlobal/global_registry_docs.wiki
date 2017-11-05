@@ -37,3 +37,6 @@ Specifying `fields=*` does **not** return any relationships. For all fields and 
 The `id` and `parent_id` fields, which indicate the hierarchy of entities, may be mentioned in the `fields=` list to be explicitly included in the response. If you specify `fields=*`, you also get these fields.
 
 The `client_integration_id` field, however, is **always** returned when it has a value; mentioning or omitting it in `fields=` has no effect.
+
+### Relationship Entities
+If the requested entity is a relationship entity, the two sides of the relationship are returned with default fields populated. The set of fields to return in each is not, at present, configurable.
