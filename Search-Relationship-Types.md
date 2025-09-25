@@ -40,11 +40,10 @@ In this example, results are filtered to show only Relationship Types involving 
         }
     ],
     "meta": {
-        "from": 1,
         "page": 1,
-        "to": 1,
-        "total": 1,
-        "total_pages": 1
+        "next_page": false,
+        "from": 1,
+        "to": 1
     }
 }
 ```
