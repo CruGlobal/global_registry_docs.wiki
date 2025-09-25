@@ -62,11 +62,10 @@ order | string<br>_optional_ | Set the sort order for the response. Multiple ord
         }
     ],
     "meta": {
-        "total": 62,
-        "from": 1,
-        "to": 2,
         "page": 1,
-        "total_pages": 31
+        "next_page": false,
+        "from": 1,
+        "to": 2
     }
 }
 ```
