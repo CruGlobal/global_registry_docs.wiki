@@ -30,11 +30,10 @@ GET /relationship_types
         ...
     ],
     "meta": {
-        "from": 1,
         "page": 1,
-        "to": 2,
-        "total": 2,
-        "total_pages": 1
+        "next_page": true,
+        "from": 1,
+        "to": 25
     }
 }
 ```
